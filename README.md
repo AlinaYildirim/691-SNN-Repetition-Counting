@@ -14,7 +14,7 @@ We tested whether spiking neural networks could count exercise repetitions from 
 - Different spike encodings, including delta, zero crossing and BSA.
 - Oversampling rarer repetition counts.
 - Feedforward and Conv1D SNNs, including multiband filtering.
-- Abhishek’s threshold detectors and an SNN that learns from their events.
+- Threshold detectors provided by Abhishek Varghese, the TA for CICS691, and an SNN that learns from their events.
 - A final hybrid SNN that selects between detector-generated count candidates.
 
 The notebooks contain the code, saved plots and results. Each notebook explains its preprocessing, training setup and evaluation split.
@@ -63,4 +63,4 @@ MM-Fit contains mostly ten-repetition sets, and our RecoFit experiments use a sm
 - [XGBoost](https://xgboost.readthedocs.io/)
 - [scikit-learn](https://scikit-learn.org/stable/)
 
-The numerical results come from our experiments. Abhishek Varghese provided the threshold-detector approach used in the later experiments.
+The numerical results come from our experiments. Abhishek Varghese, the teaching assistant (TA) for CICS691, provided the threshold-detector approach used in the later experiments.
