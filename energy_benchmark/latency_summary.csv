@@ -1,0 +1,5 @@
+method,n,model_only_mean_ms,model_only_median_ms,end_to_end_mean_ms,end_to_end_median_ms
+event_gated_SNN,443,275.508,263.035,289.251,280.167
+hysteresis_SNN,443,42.236,40.163,46.519,44.091
+long_context_SNN,443,128.491,120.54,129.342,122.053
+vote_no_bias,443,5.354,5.017,12.439,12.332

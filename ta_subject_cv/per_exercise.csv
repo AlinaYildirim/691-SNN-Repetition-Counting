@@ -1,0 +1,81 @@
+dataset,model,exercise,n,mae
+RecoFit,SNN_delta,Burpee,44,8.109210231087424
+RecoFit,SNN_delta,Dip,46,4.758541428524515
+RecoFit,SNN_delta,"Lunge (alternating both legs, weight optional)",43,3.9218641769054323
+RecoFit,SNN_delta,Overhead Triceps Extension,42,3.540751264208839
+RecoFit,SNN_delta,Pushup (knee or foot variation),44,7.282068133354187
+RecoFit,SNN_delta,Shoulder Press (dumbbell),45,4.127975188361274
+RecoFit,SNN_delta,Sit-up (hands positioned behind head),43,3.5184949386951536
+RecoFit,SNN_delta,"Squat (arms in front of body, parallel to ground)",44,4.540736426006664
+RecoFit,SNN_delta,"Two-arm Dumbbell Curl (both arms, not alternating)",47,3.392295198237642
+RecoFit,SNN_delta,V-up,45,3.477622477213542
+RecoFit,SNN_hysteresis84,Burpee,44,4.984767025167292
+RecoFit,SNN_hysteresis84,Dip,46,2.774835431057474
+RecoFit,SNN_hysteresis84,"Lunge (alternating both legs, weight optional)",43,3.472194250239882
+RecoFit,SNN_hysteresis84,Overhead Triceps Extension,42,1.286192190079462
+RecoFit,SNN_hysteresis84,Pushup (knee or foot variation),44,4.221514604308388
+RecoFit,SNN_hysteresis84,Shoulder Press (dumbbell),45,2.1927471584743925
+RecoFit,SNN_hysteresis84,Sit-up (hands positioned behind head),43,1.822715958883596
+RecoFit,SNN_hysteresis84,"Squat (arms in front of body, parallel to ground)",44,4.121942043304443
+RecoFit,SNN_hysteresis84,"Two-arm Dumbbell Curl (both arms, not alternating)",47,2.1852318581114423
+RecoFit,SNN_hysteresis84,V-up,45,1.41622920566135
+RecoFit,always_10,Burpee,44,2.022727272727273
+RecoFit,always_10,Dip,46,6.739130434782608
+RecoFit,always_10,"Lunge (alternating both legs, weight optional)",43,10.348837209302326
+RecoFit,always_10,Overhead Triceps Extension,42,7.404761904761905
+RecoFit,always_10,Pushup (knee or foot variation),44,7.7727272727272725
+RecoFit,always_10,Shoulder Press (dumbbell),45,6.844444444444444
+RecoFit,always_10,Sit-up (hands positioned behind head),43,8.023255813953488
+RecoFit,always_10,"Squat (arms in front of body, parallel to ground)",44,13.363636363636363
+RecoFit,always_10,"Two-arm Dumbbell Curl (both arms, not alternating)",47,7.851063829787234
+RecoFit,always_10,V-up,45,5.688888888888889
+RecoFit,detector_median,Burpee,44,11.977272727272727
+RecoFit,detector_median,Dip,46,0.8913043478260869
+RecoFit,detector_median,"Lunge (alternating both legs, weight optional)",43,9.162790697674419
+RecoFit,detector_median,Overhead Triceps Extension,42,0.38095238095238093
+RecoFit,detector_median,Pushup (knee or foot variation),44,0.9090909090909091
+RecoFit,detector_median,Shoulder Press (dumbbell),45,0.7888888888888889
+RecoFit,detector_median,Sit-up (hands positioned behind head),43,0.4883720930232558
+RecoFit,detector_median,"Squat (arms in front of body, parallel to ground)",44,0.8863636363636364
+RecoFit,detector_median,"Two-arm Dumbbell Curl (both arms, not alternating)",47,0.24468085106382978
+RecoFit,detector_median,V-up,45,0.7
+RecoFit,detector_vote,Burpee,44,6.976085204981581
+RecoFit,detector_vote,Dip,46,1.7816286752849215
+RecoFit,detector_vote,"Lunge (alternating both legs, weight optional)",43,4.983495836045006
+RecoFit,detector_vote,Overhead Triceps Extension,42,1.6611460157806621
+RecoFit,detector_vote,Pushup (knee or foot variation),44,2.2828034808988145
+RecoFit,detector_vote,Shoulder Press (dumbbell),45,1.5193246324264547
+RecoFit,detector_vote,Sit-up (hands positioned behind head),43,1.4454776110979675
+RecoFit,detector_vote,"Squat (arms in front of body, parallel to ground)",44,2.151502637389561
+RecoFit,detector_vote,"Two-arm Dumbbell Curl (both arms, not alternating)",47,1.3324722685458785
+RecoFit,detector_vote,V-up,45,1.1908467570498191
+RecoFit,duration_only,Burpee,44,7.055160351653282
+RecoFit,duration_only,Dip,46,2.680019823002328
+RecoFit,duration_only,"Lunge (alternating both legs, weight optional)",43,2.3454636122994312
+RecoFit,duration_only,Overhead Triceps Extension,42,2.545401555731658
+RecoFit,duration_only,Pushup (knee or foot variation),44,3.132706070523081
+RecoFit,duration_only,Shoulder Press (dumbbell),45,2.316414140482507
+RecoFit,duration_only,Sit-up (hands positioned behind head),43,2.5940849600730913
+RecoFit,duration_only,"Squat (arms in front of body, parallel to ground)",44,5.855354760203486
+RecoFit,duration_only,"Two-arm Dumbbell Curl (both arms, not alternating)",47,2.8221853486267334
+RecoFit,duration_only,V-up,45,2.4457869597764943
+RecoFit,train_median,Burpee,44,6.613636363636363
+RecoFit,train_median,Dip,46,3.369565217391304
+RecoFit,train_median,"Lunge (alternating both legs, weight optional)",43,3.1627906976744184
+RecoFit,train_median,Overhead Triceps Extension,42,3.0238095238095237
+RecoFit,train_median,Pushup (knee or foot variation),44,2.8863636363636362
+RecoFit,train_median,Shoulder Press (dumbbell),45,3.0
+RecoFit,train_median,Sit-up (hands positioned behind head),43,2.744186046511628
+RecoFit,train_median,"Squat (arms in front of body, parallel to ground)",44,7.0227272727272725
+RecoFit,train_median,"Two-arm Dumbbell Curl (both arms, not alternating)",47,3.617021276595745
+RecoFit,train_median,V-up,45,3.2222222222222223
+RecoFit,vote_no_bias,Burpee,44,8.278534369035201
+RecoFit,vote_no_bias,Dip,46,1.0110192506209663
+RecoFit,vote_no_bias,"Lunge (alternating both legs, weight optional)",43,6.254976095155228
+RecoFit,vote_no_bias,Overhead Triceps Extension,42,0.3844030016944522
+RecoFit,vote_no_bias,Pushup (knee or foot variation),44,1.2871994538740679
+RecoFit,vote_no_bias,Shoulder Press (dumbbell),45,0.9999632517496745
+RecoFit,vote_no_bias,Sit-up (hands positioned behind head),43,0.4636773841325627
+RecoFit,vote_no_bias,"Squat (arms in front of body, parallel to ground)",44,1.2015890858390115
+RecoFit,vote_no_bias,"Two-arm Dumbbell Curl (both arms, not alternating)",47,0.2938994752599838
+RecoFit,vote_no_bias,V-up,45,0.5771030849880643

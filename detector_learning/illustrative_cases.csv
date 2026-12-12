@@ -1,0 +1,21 @@
+dataset,id,selection,model,actual,predicted
+RecoFit,rf00313_s240_Pushup_knee_or_foot_variation_,largest vote advantage,vote_no_bias,"1764    30
+Name: actual, dtype: int64","1764    28.531082
+Name: predicted, dtype: float64"
+RecoFit,rf00313_s240_Pushup_knee_or_foot_variation_,largest vote advantage,SNN_hysteresis84,"1818    30
+Name: actual, dtype: int64","1818    15.845037
+Name: predicted, dtype: float64"
+RecoFit,rf00313_s240_Pushup_knee_or_foot_variation_,largest vote advantage,ridge_detector_counts,"Series([], Name: actual, dtype: int64)","Series([], Name: predicted, dtype: float64)"
+RecoFit,rf00313_s240_Pushup_knee_or_foot_variation_,largest vote advantage,event_gated_SNN,"Series([], Name: actual, dtype: int64)","Series([], Name: predicted, dtype: float64)"
+RecoFit,rf00150_s506_Burpee,largest SNN advantage,vote_no_bias,"2554    10
+Name: actual, dtype: int64","2554    35.707542
+Name: predicted, dtype: float64"
+RecoFit,rf00150_s506_Burpee,largest SNN advantage,SNN_hysteresis84,"2614    10
+Name: actual, dtype: int64","2614    20.844675
+Name: predicted, dtype: float64"
+RecoFit,rf00150_s506_Burpee,largest SNN advantage,ridge_detector_counts,"3604    10
+Name: actual, dtype: int64","3604    22.34366
+Name: predicted, dtype: float64"
+RecoFit,rf00150_s506_Burpee,largest SNN advantage,event_gated_SNN,"3614    10
+Name: actual, dtype: int64","3614    25.286221
+Name: predicted, dtype: float64"

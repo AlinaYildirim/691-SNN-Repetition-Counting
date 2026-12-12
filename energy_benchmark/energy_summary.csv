@@ -1,0 +1,9 @@
+method,scope,trials,energy_j,latency_ms,edp,energy_sd
+event_gated_SNN,end_to_end,3,1.869195,97.558536,0.183527,0.022061
+event_gated_SNN,model_only,3,1.771668,92.864796,0.164342,0.024492
+hysteresis_SNN,end_to_end,3,0.914277,47.826808,0.043337,0.008013
+hysteresis_SNN,model_only,3,0.816346,43.347067,0.035751,0.011803
+long_context_SNN,end_to_end,3,2.524431,132.343359,0.334092,0.029722
+long_context_SNN,model_only,3,2.504073,132.776875,0.332483,0.022892
+vote_no_bias,end_to_end,3,0.08227,3.904835,0.000322,0.002795
+vote_no_bias,model_only,3,0.040265,1.776961,7.2e-05,0.000664

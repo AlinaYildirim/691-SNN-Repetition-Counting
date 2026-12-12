@@ -1,0 +1,311 @@
+dataset,fold,model,id,participant,exercise,actual,predicted,rounded
+RecoFit,30,ridge_detector_counts,rf00399_s252_Burpee,252,Burpee,10,13.343460083007812,13
+RecoFit,30,ridge_detector_counts,rf00400_s252_Dip,252,Dip,14,14.553112983703613,15
+RecoFit,30,ridge_detector_counts,rf00401_s252_Lunge_alternating_both_legs_weight_optional_,252,"Lunge (alternating both legs, weight optional)",20,20.913192749023438,21
+RecoFit,30,ridge_detector_counts,rf00402_s252_Overhead_Triceps_Extension,252,Overhead Triceps Extension,15,16.534839630126953,17
+RecoFit,30,ridge_detector_counts,rf00403_s252_Pushup_knee_or_foot_variation_,252,Pushup (knee or foot variation),15,15.62310791015625,16
+RecoFit,30,ridge_detector_counts,rf00404_s252_Shoulder_Press_dumbbell_,252,Shoulder Press (dumbbell),15,15.883028030395508,16
+RecoFit,30,ridge_detector_counts,rf00405_s252_Sit_up_hands_positioned_behind_head_,252,Sit-up (hands positioned behind head),10,11.260272026062012,11
+RecoFit,30,ridge_detector_counts,rf00406_s252_Squat_arms_in_front_of_body_parallel_to_ground_,252,"Squat (arms in front of body, parallel to ground)",20,16.735517501831055,17
+RecoFit,30,ridge_detector_counts,rf00407_s252_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,252,"Two-arm Dumbbell Curl (both arms, not alternating)",20,19.957481384277344,20
+RecoFit,30,ridge_detector_counts,rf00408_s252_V_up,252,V-up,15,16.22574806213379,16
+RecoFit,30,event_gated_SNN,rf00399_s252_Burpee,252,Burpee,10,13.579504013061523,14
+RecoFit,30,event_gated_SNN,rf00400_s252_Dip,252,Dip,14,12.734719276428223,13
+RecoFit,30,event_gated_SNN,rf00401_s252_Lunge_alternating_both_legs_weight_optional_,252,"Lunge (alternating both legs, weight optional)",20,20.721216201782227,21
+RecoFit,30,event_gated_SNN,rf00402_s252_Overhead_Triceps_Extension,252,Overhead Triceps Extension,15,13.4924898147583,13
+RecoFit,30,event_gated_SNN,rf00403_s252_Pushup_knee_or_foot_variation_,252,Pushup (knee or foot variation),15,14.127622604370117,14
+RecoFit,30,event_gated_SNN,rf00404_s252_Shoulder_Press_dumbbell_,252,Shoulder Press (dumbbell),15,14.495583534240723,14
+RecoFit,30,event_gated_SNN,rf00405_s252_Sit_up_hands_positioned_behind_head_,252,Sit-up (hands positioned behind head),10,10.139869689941406,10
+RecoFit,30,event_gated_SNN,rf00406_s252_Squat_arms_in_front_of_body_parallel_to_ground_,252,"Squat (arms in front of body, parallel to ground)",20,13.972565650939941,14
+RecoFit,30,event_gated_SNN,rf00407_s252_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,252,"Two-arm Dumbbell Curl (both arms, not alternating)",20,22.281999588012695,22
+RecoFit,30,event_gated_SNN,rf00408_s252_V_up,252,V-up,15,14.194684982299805,14
+RecoFit,31,ridge_detector_counts,rf00409_s253_Burpee,253,Burpee,21,25.58708381652832,26
+RecoFit,31,ridge_detector_counts,rf00410_s253_Dip,253,Dip,20,22.23857879638672,22
+RecoFit,31,ridge_detector_counts,rf00411_s253_Lunge_alternating_both_legs_weight_optional_,253,"Lunge (alternating both legs, weight optional)",16,11.554696083068848,12
+RecoFit,31,ridge_detector_counts,rf00412_s253_Overhead_Triceps_Extension,253,Overhead Triceps Extension,20,22.795860290527344,23
+RecoFit,31,ridge_detector_counts,rf00413_s253_Pushup_knee_or_foot_variation_,253,Pushup (knee or foot variation),20,13.91257095336914,14
+RecoFit,31,ridge_detector_counts,rf00414_s253_Shoulder_Press_dumbbell_,253,Shoulder Press (dumbbell),20,11.105348587036133,11
+RecoFit,31,ridge_detector_counts,rf00415_s253_Sit_up_hands_positioned_behind_head_,253,Sit-up (hands positioned behind head),20,16.049549102783203,16
+RecoFit,31,ridge_detector_counts,rf00416_s253_Squat_arms_in_front_of_body_parallel_to_ground_,253,"Squat (arms in front of body, parallel to ground)",30,27.53630256652832,28
+RecoFit,31,ridge_detector_counts,rf00417_s253_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,253,"Two-arm Dumbbell Curl (both arms, not alternating)",15,18.598251342773438,19
+RecoFit,31,ridge_detector_counts,rf00418_s253_V_up,253,V-up,20,17.615697860717773,18
+RecoFit,31,event_gated_SNN,rf00409_s253_Burpee,253,Burpee,21,33.71903991699219,34
+RecoFit,31,event_gated_SNN,rf00410_s253_Dip,253,Dip,20,19.13810920715332,19
+RecoFit,31,event_gated_SNN,rf00411_s253_Lunge_alternating_both_legs_weight_optional_,253,"Lunge (alternating both legs, weight optional)",16,18.36640167236328,18
+RecoFit,31,event_gated_SNN,rf00412_s253_Overhead_Triceps_Extension,253,Overhead Triceps Extension,20,19.286596298217773,19
+RecoFit,31,event_gated_SNN,rf00413_s253_Pushup_knee_or_foot_variation_,253,Pushup (knee or foot variation),20,12.505154609680176,13
+RecoFit,31,event_gated_SNN,rf00414_s253_Shoulder_Press_dumbbell_,253,Shoulder Press (dumbbell),20,14.283121109008789,14
+RecoFit,31,event_gated_SNN,rf00415_s253_Sit_up_hands_positioned_behind_head_,253,Sit-up (hands positioned behind head),20,18.515806198120117,19
+RecoFit,31,event_gated_SNN,rf00416_s253_Squat_arms_in_front_of_body_parallel_to_ground_,253,"Squat (arms in front of body, parallel to ground)",30,33.121559143066406,33
+RecoFit,31,event_gated_SNN,rf00417_s253_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,253,"Two-arm Dumbbell Curl (both arms, not alternating)",15,18.84832000732422,19
+RecoFit,31,event_gated_SNN,rf00418_s253_V_up,253,V-up,20,20.6765079498291,21
+RecoFit,32,ridge_detector_counts,rf00140_s502_Burpee,502,Burpee,15,16.65306282043457,17
+RecoFit,32,ridge_detector_counts,rf00141_s502_Dip,502,Dip,21,20.218984603881836,20
+RecoFit,32,ridge_detector_counts,rf00142_s502_Lunge_alternating_both_legs_weight_optional_,502,"Lunge (alternating both legs, weight optional)",21,17.72170639038086,18
+RecoFit,32,ridge_detector_counts,rf00143_s502_Overhead_Triceps_Extension,502,Overhead Triceps Extension,16,16.414579391479492,16
+RecoFit,32,ridge_detector_counts,rf00144_s502_Pushup_knee_or_foot_variation_,502,Pushup (knee or foot variation),19,11.11435317993164,11
+RecoFit,32,ridge_detector_counts,rf00145_s502_Shoulder_Press_dumbbell_,502,Shoulder Press (dumbbell),15,17.042682647705078,17
+RecoFit,32,ridge_detector_counts,rf00146_s502_Sit_up_hands_positioned_behind_head_,502,Sit-up (hands positioned behind head),20,18.357868194580078,18
+RecoFit,32,ridge_detector_counts,rf00147_s502_Squat_arms_in_front_of_body_parallel_to_ground_,502,"Squat (arms in front of body, parallel to ground)",20,18.15083122253418,18
+RecoFit,32,ridge_detector_counts,rf00148_s502_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,502,"Two-arm Dumbbell Curl (both arms, not alternating)",15,15.297212600708008,15
+RecoFit,32,ridge_detector_counts,rf00149_s502_V_up,502,V-up,15,16.21749496459961,16
+RecoFit,32,event_gated_SNN,rf00140_s502_Burpee,502,Burpee,15,17.008771896362305,17
+RecoFit,32,event_gated_SNN,rf00141_s502_Dip,502,Dip,21,19.363996505737305,19
+RecoFit,32,event_gated_SNN,rf00142_s502_Lunge_alternating_both_legs_weight_optional_,502,"Lunge (alternating both legs, weight optional)",21,20.5474910736084,21
+RecoFit,32,event_gated_SNN,rf00143_s502_Overhead_Triceps_Extension,502,Overhead Triceps Extension,16,16.641145706176758,17
+RecoFit,32,event_gated_SNN,rf00144_s502_Pushup_knee_or_foot_variation_,502,Pushup (knee or foot variation),19,7.793333530426025,8
+RecoFit,32,event_gated_SNN,rf00145_s502_Shoulder_Press_dumbbell_,502,Shoulder Press (dumbbell),15,14.144783020019531,14
+RecoFit,32,event_gated_SNN,rf00146_s502_Sit_up_hands_positioned_behind_head_,502,Sit-up (hands positioned behind head),20,15.201188087463379,15
+RecoFit,32,event_gated_SNN,rf00147_s502_Squat_arms_in_front_of_body_parallel_to_ground_,502,"Squat (arms in front of body, parallel to ground)",20,14.705571174621582,15
+RecoFit,32,event_gated_SNN,rf00148_s502_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,502,"Two-arm Dumbbell Curl (both arms, not alternating)",15,12.809086799621582,13
+RecoFit,32,event_gated_SNN,rf00149_s502_V_up,502,V-up,15,13.714301109313965,14
+RecoFit,33,ridge_detector_counts,rf00150_s506_Burpee,506,Burpee,10,22.343660354614258,22
+RecoFit,33,ridge_detector_counts,rf00151_s506_Dip,506,Dip,15,14.248887062072754,14
+RecoFit,33,ridge_detector_counts,rf00152_s506_Lunge_alternating_both_legs_weight_optional_,506,"Lunge (alternating both legs, weight optional)",21,20.721454620361328,21
+RecoFit,33,ridge_detector_counts,rf00153_s506_Overhead_Triceps_Extension,506,Overhead Triceps Extension,14,14.405778884887695,14
+RecoFit,33,ridge_detector_counts,rf00154_s506_Pushup_knee_or_foot_variation_,506,Pushup (knee or foot variation),15,20.17479133605957,20
+RecoFit,33,ridge_detector_counts,rf00155_s506_Shoulder_Press_dumbbell_,506,Shoulder Press (dumbbell),15,16.601877212524414,17
+RecoFit,33,ridge_detector_counts,rf00156_s506_Sit_up_hands_positioned_behind_head_,506,Sit-up (hands positioned behind head),20,19.420330047607422,19
+RecoFit,33,ridge_detector_counts,rf00157_s506_Squat_arms_in_front_of_body_parallel_to_ground_,506,"Squat (arms in front of body, parallel to ground)",20,19.649106979370117,20
+RecoFit,33,ridge_detector_counts,rf00158_s506_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,506,"Two-arm Dumbbell Curl (both arms, not alternating)",15,15.855210304260254,16
+RecoFit,33,ridge_detector_counts,rf00159_s506_V_up,506,V-up,18,16.226167678833008,16
+RecoFit,33,event_gated_SNN,rf00150_s506_Burpee,506,Burpee,10,25.28622055053711,25
+RecoFit,33,event_gated_SNN,rf00151_s506_Dip,506,Dip,15,12.883673667907715,13
+RecoFit,33,event_gated_SNN,rf00152_s506_Lunge_alternating_both_legs_weight_optional_,506,"Lunge (alternating both legs, weight optional)",21,25.651052474975586,26
+RecoFit,33,event_gated_SNN,rf00153_s506_Overhead_Triceps_Extension,506,Overhead Triceps Extension,14,13.576861381530762,14
+RecoFit,33,event_gated_SNN,rf00154_s506_Pushup_knee_or_foot_variation_,506,Pushup (knee or foot variation),15,16.47732925415039,16
+RecoFit,33,event_gated_SNN,rf00155_s506_Shoulder_Press_dumbbell_,506,Shoulder Press (dumbbell),15,14.55103588104248,15
+RecoFit,33,event_gated_SNN,rf00156_s506_Sit_up_hands_positioned_behind_head_,506,Sit-up (hands positioned behind head),20,19.407333374023438,19
+RecoFit,33,event_gated_SNN,rf00157_s506_Squat_arms_in_front_of_body_parallel_to_ground_,506,"Squat (arms in front of body, parallel to ground)",20,19.77513885498047,20
+RecoFit,33,event_gated_SNN,rf00158_s506_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,506,"Two-arm Dumbbell Curl (both arms, not alternating)",15,14.417634010314941,14
+RecoFit,33,event_gated_SNN,rf00159_s506_V_up,506,V-up,18,16.743642807006836,17
+RecoFit,34,ridge_detector_counts,rf00160_s512_Burpee,512,Burpee,9,13.046969413757324,13
+RecoFit,34,ridge_detector_counts,rf00161_s512_Dip,512,Dip,15,14.825331687927246,15
+RecoFit,34,ridge_detector_counts,rf00162_s512_Lunge_alternating_both_legs_weight_optional_,512,"Lunge (alternating both legs, weight optional)",20,18.303539276123047,18
+RecoFit,34,ridge_detector_counts,rf00163_s512_Overhead_Triceps_Extension,512,Overhead Triceps Extension,10,12.364377975463867,12
+RecoFit,34,ridge_detector_counts,rf00164_s512_Pushup_knee_or_foot_variation_,512,Pushup (knee or foot variation),20,15.400821685791016,15
+RecoFit,34,ridge_detector_counts,rf00165_s512_Shoulder_Press_dumbbell_,512,Shoulder Press (dumbbell),15,15.125707626342773,15
+RecoFit,34,ridge_detector_counts,rf00166_s512_Sit_up_hands_positioned_behind_head_,512,Sit-up (hands positioned behind head),20,18.117897033691406,18
+RecoFit,34,ridge_detector_counts,rf00167_s512_Squat_arms_in_front_of_body_parallel_to_ground_,512,"Squat (arms in front of body, parallel to ground)",10,13.27299690246582,13
+RecoFit,34,ridge_detector_counts,rf00168_s512_Squat_arms_in_front_of_body_parallel_to_ground_,512,"Squat (arms in front of body, parallel to ground)",10,12.402315139770508,12
+RecoFit,34,ridge_detector_counts,rf00169_s512_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,512,"Two-arm Dumbbell Curl (both arms, not alternating)",12,15.719633102416992,16
+RecoFit,34,ridge_detector_counts,rf00170_s512_V_up,512,V-up,15,16.680423736572266,17
+RecoFit,34,event_gated_SNN,rf00160_s512_Burpee,512,Burpee,9,13.622786521911621,14
+RecoFit,34,event_gated_SNN,rf00161_s512_Dip,512,Dip,15,10.873385429382324,11
+RecoFit,34,event_gated_SNN,rf00162_s512_Lunge_alternating_both_legs_weight_optional_,512,"Lunge (alternating both legs, weight optional)",20,22.803176879882812,23
+RecoFit,34,event_gated_SNN,rf00163_s512_Overhead_Triceps_Extension,512,Overhead Triceps Extension,10,9.050443649291992,9
+RecoFit,34,event_gated_SNN,rf00164_s512_Pushup_knee_or_foot_variation_,512,Pushup (knee or foot variation),20,12.03522777557373,12
+RecoFit,34,event_gated_SNN,rf00165_s512_Shoulder_Press_dumbbell_,512,Shoulder Press (dumbbell),15,11.647627830505371,12
+RecoFit,34,event_gated_SNN,rf00166_s512_Sit_up_hands_positioned_behind_head_,512,Sit-up (hands positioned behind head),20,16.763046264648438,17
+RecoFit,34,event_gated_SNN,rf00167_s512_Squat_arms_in_front_of_body_parallel_to_ground_,512,"Squat (arms in front of body, parallel to ground)",10,8.65597915649414,9
+RecoFit,34,event_gated_SNN,rf00168_s512_Squat_arms_in_front_of_body_parallel_to_ground_,512,"Squat (arms in front of body, parallel to ground)",10,8.205010414123535,8
+RecoFit,34,event_gated_SNN,rf00169_s512_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,512,"Two-arm Dumbbell Curl (both arms, not alternating)",12,13.359649658203125,13
+RecoFit,34,event_gated_SNN,rf00170_s512_V_up,512,V-up,15,14.419086456298828,14
+RecoFit,35,ridge_detector_counts,rf00171_s517_Burpee,517,Burpee,14,18.699403762817383,19
+RecoFit,35,ridge_detector_counts,rf00172_s517_Dip,517,Dip,20,21.664628982543945,22
+RecoFit,35,ridge_detector_counts,rf00173_s517_Lunge_alternating_both_legs_weight_optional_,517,"Lunge (alternating both legs, weight optional)",20,22.784685134887695,23
+RecoFit,35,ridge_detector_counts,rf00174_s517_Overhead_Triceps_Extension,517,Overhead Triceps Extension,20,20.518978118896484,21
+RecoFit,35,ridge_detector_counts,rf00175_s517_Pushup_knee_or_foot_variation_,517,Pushup (knee or foot variation),20,11.952570915222168,12
+RecoFit,35,ridge_detector_counts,rf00176_s517_Shoulder_Press_dumbbell_,517,Shoulder Press (dumbbell),15,14.91489028930664,15
+RecoFit,35,ridge_detector_counts,rf00177_s517_Sit_up_hands_positioned_behind_head_,517,Sit-up (hands positioned behind head),20,19.515119552612305,20
+RecoFit,35,ridge_detector_counts,rf00178_s517_Squat_arms_in_front_of_body_parallel_to_ground_,517,"Squat (arms in front of body, parallel to ground)",30,24.75349998474121,25
+RecoFit,35,ridge_detector_counts,rf00179_s517_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,517,"Two-arm Dumbbell Curl (both arms, not alternating)",20,23.649715423583984,24
+RecoFit,35,ridge_detector_counts,rf00180_s517_V_up,517,V-up,15,17.79277801513672,18
+RecoFit,35,event_gated_SNN,rf00171_s517_Burpee,517,Burpee,14,20.633644104003906,21
+RecoFit,35,event_gated_SNN,rf00172_s517_Dip,517,Dip,20,18.887392044067383,19
+RecoFit,35,event_gated_SNN,rf00173_s517_Lunge_alternating_both_legs_weight_optional_,517,"Lunge (alternating both legs, weight optional)",20,23.127105712890625,23
+RecoFit,35,event_gated_SNN,rf00174_s517_Overhead_Triceps_Extension,517,Overhead Triceps Extension,20,18.750164031982422,19
+RecoFit,35,event_gated_SNN,rf00175_s517_Pushup_knee_or_foot_variation_,517,Pushup (knee or foot variation),20,15.193947792053223,15
+RecoFit,35,event_gated_SNN,rf00176_s517_Shoulder_Press_dumbbell_,517,Shoulder Press (dumbbell),15,13.873815536499023,14
+RecoFit,35,event_gated_SNN,rf00177_s517_Sit_up_hands_positioned_behind_head_,517,Sit-up (hands positioned behind head),20,16.29474639892578,16
+RecoFit,35,event_gated_SNN,rf00178_s517_Squat_arms_in_front_of_body_parallel_to_ground_,517,"Squat (arms in front of body, parallel to ground)",30,29.083372116088867,29
+RecoFit,35,event_gated_SNN,rf00179_s517_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,517,"Two-arm Dumbbell Curl (both arms, not alternating)",20,23.636011123657227,24
+RecoFit,35,event_gated_SNN,rf00180_s517_V_up,517,V-up,15,16.838607788085938,17
+RecoFit,36,ridge_detector_counts,rf00359_s525_Burpee,525,Burpee,10,11.283823013305664,11
+RecoFit,36,ridge_detector_counts,rf00360_s525_Dip,525,Dip,20,18.109025955200195,18
+RecoFit,36,ridge_detector_counts,rf00361_s525_Lunge_alternating_both_legs_weight_optional_,525,"Lunge (alternating both legs, weight optional)",24,21.92862319946289,22
+RecoFit,36,ridge_detector_counts,rf00362_s525_Overhead_Triceps_Extension,525,Overhead Triceps Extension,20,17.002399444580078,17
+RecoFit,36,ridge_detector_counts,rf00363_s525_Pushup_knee_or_foot_variation_,525,Pushup (knee or foot variation),20,18.438831329345703,18
+RecoFit,36,ridge_detector_counts,rf00364_s525_Shoulder_Press_dumbbell_,525,Shoulder Press (dumbbell),20,18.175251007080078,18
+RecoFit,36,ridge_detector_counts,rf00365_s525_Sit_up_hands_positioned_behind_head_,525,Sit-up (hands positioned behind head),20,20.434860229492188,20
+RecoFit,36,ridge_detector_counts,rf00366_s525_Squat_arms_in_front_of_body_parallel_to_ground_,525,"Squat (arms in front of body, parallel to ground)",30,25.833904266357422,26
+RecoFit,36,ridge_detector_counts,rf00367_s525_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,525,"Two-arm Dumbbell Curl (both arms, not alternating)",20,17.80843162536621,18
+RecoFit,36,ridge_detector_counts,rf00368_s525_V_up,525,V-up,20,17.453704833984375,17
+RecoFit,36,event_gated_SNN,rf00359_s525_Burpee,525,Burpee,10,13.73398208618164,14
+RecoFit,36,event_gated_SNN,rf00360_s525_Dip,525,Dip,20,16.53034210205078,17
+RecoFit,36,event_gated_SNN,rf00361_s525_Lunge_alternating_both_legs_weight_optional_,525,"Lunge (alternating both legs, weight optional)",24,25.798099517822266,26
+RecoFit,36,event_gated_SNN,rf00362_s525_Overhead_Triceps_Extension,525,Overhead Triceps Extension,20,19.773265838623047,20
+RecoFit,36,event_gated_SNN,rf00363_s525_Pushup_knee_or_foot_variation_,525,Pushup (knee or foot variation),20,17.614089965820312,18
+RecoFit,36,event_gated_SNN,rf00364_s525_Shoulder_Press_dumbbell_,525,Shoulder Press (dumbbell),20,17.243148803710938,17
+RecoFit,36,event_gated_SNN,rf00365_s525_Sit_up_hands_positioned_behind_head_,525,Sit-up (hands positioned behind head),20,21.444469451904297,21
+RecoFit,36,event_gated_SNN,rf00366_s525_Squat_arms_in_front_of_body_parallel_to_ground_,525,"Squat (arms in front of body, parallel to ground)",30,26.424657821655273,26
+RecoFit,36,event_gated_SNN,rf00367_s525_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,525,"Two-arm Dumbbell Curl (both arms, not alternating)",20,20.90994644165039,21
+RecoFit,36,event_gated_SNN,rf00368_s525_V_up,525,V-up,20,20.756973266601562,21
+RecoFit,37,ridge_detector_counts,rf00329_s526_Burpee,526,Burpee,10,13.48781967163086,13
+RecoFit,37,ridge_detector_counts,rf00330_s526_Burpee,526,Burpee,10,13.473569869995117,13
+RecoFit,37,ridge_detector_counts,rf00331_s526_Dip,526,Dip,10,12.014368057250977,12
+RecoFit,37,ridge_detector_counts,rf00332_s526_Dip,526,Dip,10,11.98651123046875,12
+RecoFit,37,ridge_detector_counts,rf00333_s526_Dip,526,Dip,10,11.298686027526855,11
+RecoFit,37,ridge_detector_counts,rf00334_s526_Lunge_alternating_both_legs_weight_optional_,526,"Lunge (alternating both legs, weight optional)",20,17.59425926208496,18
+RecoFit,37,ridge_detector_counts,rf00335_s526_Overhead_Triceps_Extension,526,Overhead Triceps Extension,10,12.195810317993164,12
+RecoFit,37,ridge_detector_counts,rf00336_s526_Overhead_Triceps_Extension,526,Overhead Triceps Extension,10,12.763954162597656,13
+RecoFit,37,ridge_detector_counts,rf00337_s526_Pushup_knee_or_foot_variation_,526,Pushup (knee or foot variation),25,12.48828125,12
+RecoFit,37,ridge_detector_counts,rf00338_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,11.011603355407715,11
+RecoFit,37,ridge_detector_counts,rf00339_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,10.433931350708008,10
+RecoFit,37,ridge_detector_counts,rf00340_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,10.444070816040039,10
+RecoFit,37,ridge_detector_counts,rf00341_s526_Sit_up_hands_positioned_behind_head_,526,Sit-up (hands positioned behind head),30,25.86511993408203,26
+RecoFit,37,ridge_detector_counts,rf00342_s526_Squat_arms_in_front_of_body_parallel_to_ground_,526,"Squat (arms in front of body, parallel to ground)",10,13.54825210571289,14
+RecoFit,37,ridge_detector_counts,rf00343_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,13.728857040405273,14
+RecoFit,37,ridge_detector_counts,rf00344_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,12.327342987060547,12
+RecoFit,37,ridge_detector_counts,rf00345_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,13.278668403625488,13
+RecoFit,37,ridge_detector_counts,rf00346_s526_V_up,526,V-up,10,13.33187198638916,13
+RecoFit,37,ridge_detector_counts,rf00347_s526_V_up,526,V-up,10,12.723421096801758,13
+RecoFit,37,ridge_detector_counts,rf00348_s526_V_up,526,V-up,10,12.66777229309082,13
+RecoFit,37,event_gated_SNN,rf00329_s526_Burpee,526,Burpee,10,12.049481391906738,12
+RecoFit,37,event_gated_SNN,rf00330_s526_Burpee,526,Burpee,10,12.44718074798584,12
+RecoFit,37,event_gated_SNN,rf00331_s526_Dip,526,Dip,10,8.24367904663086,8
+RecoFit,37,event_gated_SNN,rf00332_s526_Dip,526,Dip,10,7.663974285125732,8
+RecoFit,37,event_gated_SNN,rf00333_s526_Dip,526,Dip,10,7.196026802062988,7
+RecoFit,37,event_gated_SNN,rf00334_s526_Lunge_alternating_both_legs_weight_optional_,526,"Lunge (alternating both legs, weight optional)",20,19.828533172607422,20
+RecoFit,37,event_gated_SNN,rf00335_s526_Overhead_Triceps_Extension,526,Overhead Triceps Extension,10,8.605525016784668,9
+RecoFit,37,event_gated_SNN,rf00336_s526_Overhead_Triceps_Extension,526,Overhead Triceps Extension,10,9.107026100158691,9
+RecoFit,37,event_gated_SNN,rf00337_s526_Pushup_knee_or_foot_variation_,526,Pushup (knee or foot variation),25,9.936395645141602,10
+RecoFit,37,event_gated_SNN,rf00338_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,6.309895992279053,6
+RecoFit,37,event_gated_SNN,rf00339_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,5.881444454193115,6
+RecoFit,37,event_gated_SNN,rf00340_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,5.39825963973999,5
+RecoFit,37,event_gated_SNN,rf00341_s526_Sit_up_hands_positioned_behind_head_,526,Sit-up (hands positioned behind head),30,28.63414192199707,29
+RecoFit,37,event_gated_SNN,rf00342_s526_Squat_arms_in_front_of_body_parallel_to_ground_,526,"Squat (arms in front of body, parallel to ground)",10,8.764020919799805,9
+RecoFit,37,event_gated_SNN,rf00343_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,11.128178596496582,11
+RecoFit,37,event_gated_SNN,rf00344_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,9.550975799560547,10
+RecoFit,37,event_gated_SNN,rf00345_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,10.231038093566895,10
+RecoFit,37,event_gated_SNN,rf00346_s526_V_up,526,V-up,10,9.621391296386719,10
+RecoFit,37,event_gated_SNN,rf00347_s526_V_up,526,V-up,10,8.005535125732422,8
+RecoFit,37,event_gated_SNN,rf00348_s526_V_up,526,V-up,10,8.051141738891602,8
+RecoFit,38,ridge_detector_counts,rf00429_s531_Burpee,531,Burpee,10,4.493901252746582,4
+RecoFit,38,ridge_detector_counts,rf00430_s531_Dip,531,Dip,18,18.257308959960938,18
+RecoFit,38,ridge_detector_counts,rf00431_s531_Lunge_alternating_both_legs_weight_optional_,531,"Lunge (alternating both legs, weight optional)",20,16.16415023803711,16
+RecoFit,38,ridge_detector_counts,rf00432_s531_Overhead_Triceps_Extension,531,Overhead Triceps Extension,20,18.86385154724121,19
+RecoFit,38,ridge_detector_counts,rf00433_s531_Pushup_knee_or_foot_variation_,531,Pushup (knee or foot variation),20,13.613404273986816,14
+RecoFit,38,ridge_detector_counts,rf00434_s531_Shoulder_Press_dumbbell_,531,Shoulder Press (dumbbell),15,11.157761573791504,11
+RecoFit,38,ridge_detector_counts,rf00435_s531_Sit_up_hands_positioned_behind_head_,531,Sit-up (hands positioned behind head),20,20.0822811126709,20
+RecoFit,38,ridge_detector_counts,rf00436_s531_Squat_arms_in_front_of_body_parallel_to_ground_,531,"Squat (arms in front of body, parallel to ground)",25,9.01310920715332,9
+RecoFit,38,ridge_detector_counts,rf00437_s531_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,531,"Two-arm Dumbbell Curl (both arms, not alternating)",10,12.325005531311035,12
+RecoFit,38,ridge_detector_counts,rf00438_s531_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,531,"Two-arm Dumbbell Curl (both arms, not alternating)",10,12.445283889770508,12
+RecoFit,38,ridge_detector_counts,rf00439_s531_V_up,531,V-up,15,18.97345542907715,19
+RecoFit,38,event_gated_SNN,rf00429_s531_Burpee,531,Burpee,10,20.09425926208496,20
+RecoFit,38,event_gated_SNN,rf00430_s531_Dip,531,Dip,18,16.61520767211914,17
+RecoFit,38,event_gated_SNN,rf00431_s531_Lunge_alternating_both_legs_weight_optional_,531,"Lunge (alternating both legs, weight optional)",20,21.02895736694336,21
+RecoFit,38,event_gated_SNN,rf00432_s531_Overhead_Triceps_Extension,531,Overhead Triceps Extension,20,18.312881469726562,18
+RecoFit,38,event_gated_SNN,rf00433_s531_Pushup_knee_or_foot_variation_,531,Pushup (knee or foot variation),20,12.77804183959961,13
+RecoFit,38,event_gated_SNN,rf00434_s531_Shoulder_Press_dumbbell_,531,Shoulder Press (dumbbell),15,13.663490295410156,14
+RecoFit,38,event_gated_SNN,rf00435_s531_Sit_up_hands_positioned_behind_head_,531,Sit-up (hands positioned behind head),20,17.00894546508789,17
+RecoFit,38,event_gated_SNN,rf00436_s531_Squat_arms_in_front_of_body_parallel_to_ground_,531,"Squat (arms in front of body, parallel to ground)",25,16.058002471923828,16
+RecoFit,38,event_gated_SNN,rf00437_s531_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,531,"Two-arm Dumbbell Curl (both arms, not alternating)",10,9.464244842529297,9
+RecoFit,38,event_gated_SNN,rf00438_s531_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,531,"Two-arm Dumbbell Curl (both arms, not alternating)",10,9.28190803527832,9
+RecoFit,38,event_gated_SNN,rf00439_s531_V_up,531,V-up,15,14.321935653686523,14
+RecoFit,39,ridge_detector_counts,rf00419_s532_Burpee,532,Burpee,9,24.581079483032227,25
+RecoFit,39,ridge_detector_counts,rf00420_s532_Dip,532,Dip,15,13.055651664733887,13
+RecoFit,39,ridge_detector_counts,rf00421_s532_Lunge_alternating_both_legs_weight_optional_,532,"Lunge (alternating both legs, weight optional)",20,21.590301513671875,22
+RecoFit,39,ridge_detector_counts,rf00422_s532_Overhead_Triceps_Extension,532,Overhead Triceps Extension,13,15.77962875366211,16
+RecoFit,39,ridge_detector_counts,rf00423_s532_Pushup_knee_or_foot_variation_,532,Pushup (knee or foot variation),20,17.062564849853516,17
+RecoFit,39,ridge_detector_counts,rf00424_s532_Shoulder_Press_dumbbell_,532,Shoulder Press (dumbbell),20,21.088109970092773,21
+RecoFit,39,ridge_detector_counts,rf00425_s532_Sit_up_hands_positioned_behind_head_,532,Sit-up (hands positioned behind head),18,20.22614288330078,20
+RecoFit,39,ridge_detector_counts,rf00426_s532_Squat_arms_in_front_of_body_parallel_to_ground_,532,"Squat (arms in front of body, parallel to ground)",20,20.355199813842773,20
+RecoFit,39,ridge_detector_counts,rf00427_s532_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,532,"Two-arm Dumbbell Curl (both arms, not alternating)",15,17.86868667602539,18
+RecoFit,39,ridge_detector_counts,rf00428_s532_V_up,532,V-up,20,18.916913986206055,19
+RecoFit,39,event_gated_SNN,rf00419_s532_Burpee,532,Burpee,9,33.500572204589844,34
+RecoFit,39,event_gated_SNN,rf00420_s532_Dip,532,Dip,15,13.870981216430664,14
+RecoFit,39,event_gated_SNN,rf00421_s532_Lunge_alternating_both_legs_weight_optional_,532,"Lunge (alternating both legs, weight optional)",20,25.15511131286621,25
+RecoFit,39,event_gated_SNN,rf00422_s532_Overhead_Triceps_Extension,532,Overhead Triceps Extension,13,14.811664581298828,15
+RecoFit,39,event_gated_SNN,rf00423_s532_Pushup_knee_or_foot_variation_,532,Pushup (knee or foot variation),20,14.232501029968262,14
+RecoFit,39,event_gated_SNN,rf00424_s532_Shoulder_Press_dumbbell_,532,Shoulder Press (dumbbell),20,20.75555419921875,21
+RecoFit,39,event_gated_SNN,rf00425_s532_Sit_up_hands_positioned_behind_head_,532,Sit-up (hands positioned behind head),18,21.427644729614258,21
+RecoFit,39,event_gated_SNN,rf00426_s532_Squat_arms_in_front_of_body_parallel_to_ground_,532,"Squat (arms in front of body, parallel to ground)",20,19.300018310546875,19
+RecoFit,39,event_gated_SNN,rf00427_s532_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,532,"Two-arm Dumbbell Curl (both arms, not alternating)",15,16.93283462524414,17
+RecoFit,39,event_gated_SNN,rf00428_s532_V_up,532,V-up,20,21.172115325927734,21
+RecoFit,40,ridge_detector_counts,rf00440_s539_Dip,539,Dip,15,15.677946090698242,16
+RecoFit,40,ridge_detector_counts,rf00441_s539_Pushup_knee_or_foot_variation_,539,Pushup (knee or foot variation),11,14.014808654785156,14
+RecoFit,40,ridge_detector_counts,rf00442_s539_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,539,"Two-arm Dumbbell Curl (both arms, not alternating)",17,16.60837173461914,17
+RecoFit,40,event_gated_SNN,rf00440_s539_Dip,539,Dip,15,13.293131828308105,13
+RecoFit,40,event_gated_SNN,rf00441_s539_Pushup_knee_or_foot_variation_,539,Pushup (knee or foot variation),11,11.234395980834961,11
+RecoFit,40,event_gated_SNN,rf00442_s539_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,539,"Two-arm Dumbbell Curl (both arms, not alternating)",17,16.41972541809082,16
+RecoFit,41,ridge_detector_counts,rf00020_s10002_Burpee,10002,Burpee,15,19.505096435546875,20
+RecoFit,41,ridge_detector_counts,rf00021_s10002_Dip,10002,Dip,20,18.757043838500977,19
+RecoFit,41,ridge_detector_counts,rf00022_s10002_Lunge_alternating_both_legs_weight_optional_,10002,"Lunge (alternating both legs, weight optional)",30,28.31562042236328,28
+RecoFit,41,ridge_detector_counts,rf00023_s10002_Overhead_Triceps_Extension,10002,Overhead Triceps Extension,20,22.286060333251953,22
+RecoFit,41,ridge_detector_counts,rf00024_s10002_Pushup_knee_or_foot_variation_,10002,Pushup (knee or foot variation),20,25.113422393798828,25
+RecoFit,41,ridge_detector_counts,rf00025_s10002_Shoulder_Press_dumbbell_,10002,Shoulder Press (dumbbell),20,23.210464477539062,23
+RecoFit,41,ridge_detector_counts,rf00026_s10002_Sit_up_hands_positioned_behind_head_,10002,Sit-up (hands positioned behind head),20,21.449424743652344,21
+RecoFit,41,ridge_detector_counts,rf00027_s10002_Squat_arms_in_front_of_body_parallel_to_ground_,10002,"Squat (arms in front of body, parallel to ground)",31,24.961551666259766,25
+RecoFit,41,ridge_detector_counts,rf00028_s10002_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10002,"Two-arm Dumbbell Curl (both arms, not alternating)",20,16.730276107788086,17
+RecoFit,41,ridge_detector_counts,rf00029_s10002_V_up,10002,V-up,20,21.81863021850586,22
+RecoFit,41,event_gated_SNN,rf00020_s10002_Burpee,10002,Burpee,15,18.211742401123047,18
+RecoFit,41,event_gated_SNN,rf00021_s10002_Dip,10002,Dip,20,19.457807540893555,19
+RecoFit,41,event_gated_SNN,rf00022_s10002_Lunge_alternating_both_legs_weight_optional_,10002,"Lunge (alternating both legs, weight optional)",30,27.209877014160156,27
+RecoFit,41,event_gated_SNN,rf00023_s10002_Overhead_Triceps_Extension,10002,Overhead Triceps Extension,20,21.36525535583496,21
+RecoFit,41,event_gated_SNN,rf00024_s10002_Pushup_knee_or_foot_variation_,10002,Pushup (knee or foot variation),20,19.7112979888916,20
+RecoFit,41,event_gated_SNN,rf00025_s10002_Shoulder_Press_dumbbell_,10002,Shoulder Press (dumbbell),20,19.81583595275879,20
+RecoFit,41,event_gated_SNN,rf00026_s10002_Sit_up_hands_positioned_behind_head_,10002,Sit-up (hands positioned behind head),20,22.959095001220703,23
+RecoFit,41,event_gated_SNN,rf00027_s10002_Squat_arms_in_front_of_body_parallel_to_ground_,10002,"Squat (arms in front of body, parallel to ground)",31,30.89870834350586,31
+RecoFit,41,event_gated_SNN,rf00028_s10002_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10002,"Two-arm Dumbbell Curl (both arms, not alternating)",20,18.99903678894043,19
+RecoFit,41,event_gated_SNN,rf00029_s10002_V_up,10002,V-up,20,20.832616806030273,21
+RecoFit,42,ridge_detector_counts,rf00050_s10004_Burpee,10004,Burpee,10,14.050235748291016,14
+RecoFit,42,ridge_detector_counts,rf00051_s10004_Dip,10004,Dip,15,13.83178997039795,14
+RecoFit,42,ridge_detector_counts,rf00052_s10004_Lunge_alternating_both_legs_weight_optional_,10004,"Lunge (alternating both legs, weight optional)",20,17.999425888061523,18
+RecoFit,42,ridge_detector_counts,rf00053_s10004_Overhead_Triceps_Extension,10004,Overhead Triceps Extension,14,15.413450241088867,15
+RecoFit,42,ridge_detector_counts,rf00054_s10004_Pushup_knee_or_foot_variation_,10004,Pushup (knee or foot variation),15,12.41549301147461,12
+RecoFit,42,ridge_detector_counts,rf00055_s10004_Shoulder_Press_dumbbell_,10004,Shoulder Press (dumbbell),20,20.736862182617188,21
+RecoFit,42,ridge_detector_counts,rf00056_s10004_Sit_up_hands_positioned_behind_head_,10004,Sit-up (hands positioned behind head),15,15.897526741027832,16
+RecoFit,42,ridge_detector_counts,rf00057_s10004_Squat_arms_in_front_of_body_parallel_to_ground_,10004,"Squat (arms in front of body, parallel to ground)",20,20.461179733276367,20
+RecoFit,42,ridge_detector_counts,rf00058_s10004_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10004,"Two-arm Dumbbell Curl (both arms, not alternating)",20,23.619626998901367,24
+RecoFit,42,ridge_detector_counts,rf00059_s10004_V_up,10004,V-up,16,15.972268104553223,16
+RecoFit,42,event_gated_SNN,rf00050_s10004_Burpee,10004,Burpee,10,17.2648868560791,17
+RecoFit,42,event_gated_SNN,rf00051_s10004_Dip,10004,Dip,15,12.52573013305664,13
+RecoFit,42,event_gated_SNN,rf00052_s10004_Lunge_alternating_both_legs_weight_optional_,10004,"Lunge (alternating both legs, weight optional)",20,20.515249252319336,21
+RecoFit,42,event_gated_SNN,rf00053_s10004_Overhead_Triceps_Extension,10004,Overhead Triceps Extension,14,13.013896942138672,13
+RecoFit,42,event_gated_SNN,rf00054_s10004_Pushup_knee_or_foot_variation_,10004,Pushup (knee or foot variation),15,11.7822904586792,12
+RecoFit,42,event_gated_SNN,rf00055_s10004_Shoulder_Press_dumbbell_,10004,Shoulder Press (dumbbell),20,18.262773513793945,18
+RecoFit,42,event_gated_SNN,rf00056_s10004_Sit_up_hands_positioned_behind_head_,10004,Sit-up (hands positioned behind head),15,14.967269897460938,15
+RecoFit,42,event_gated_SNN,rf00057_s10004_Squat_arms_in_front_of_body_parallel_to_ground_,10004,"Squat (arms in front of body, parallel to ground)",20,19.3469295501709,19
+RecoFit,42,event_gated_SNN,rf00058_s10004_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10004,"Two-arm Dumbbell Curl (both arms, not alternating)",20,21.436214447021484,21
+RecoFit,42,event_gated_SNN,rf00059_s10004_V_up,10004,V-up,16,14.730595588684082,15
+RecoFit,43,ridge_detector_counts,rf00060_s10005_Burpee,10005,Burpee,12,13.402524948120117,13
+RecoFit,43,ridge_detector_counts,rf00061_s10005_Dip,10005,Dip,15,15.680498123168945,16
+RecoFit,43,ridge_detector_counts,rf00062_s10005_Lunge_alternating_both_legs_weight_optional_,10005,"Lunge (alternating both legs, weight optional)",20,17.1265869140625,17
+RecoFit,43,ridge_detector_counts,rf00063_s10005_Overhead_Triceps_Extension,10005,Overhead Triceps Extension,15,15.409340858459473,15
+RecoFit,43,ridge_detector_counts,rf00064_s10005_Pushup_knee_or_foot_variation_,10005,Pushup (knee or foot variation),20,20.07655906677246,20
+RecoFit,43,ridge_detector_counts,rf00065_s10005_Shoulder_Press_dumbbell_,10005,Shoulder Press (dumbbell),15,15.97572135925293,16
+RecoFit,43,ridge_detector_counts,rf00066_s10005_Sit_up_hands_positioned_behind_head_,10005,Sit-up (hands positioned behind head),20,21.69202423095703,22
+RecoFit,43,ridge_detector_counts,rf00067_s10005_Squat_arms_in_front_of_body_parallel_to_ground_,10005,"Squat (arms in front of body, parallel to ground)",30,27.577072143554688,28
+RecoFit,43,ridge_detector_counts,rf00068_s10005_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10005,"Two-arm Dumbbell Curl (both arms, not alternating)",20,21.222881317138672,21
+RecoFit,43,ridge_detector_counts,rf00069_s10005_V_up,10005,V-up,15,16.701780319213867,17
+RecoFit,43,event_gated_SNN,rf00060_s10005_Burpee,10005,Burpee,12,12.656253814697266,13
+RecoFit,43,event_gated_SNN,rf00061_s10005_Dip,10005,Dip,15,13.640239715576172,14
+RecoFit,43,event_gated_SNN,rf00062_s10005_Lunge_alternating_both_legs_weight_optional_,10005,"Lunge (alternating both legs, weight optional)",20,17.45944595336914,17
+RecoFit,43,event_gated_SNN,rf00063_s10005_Overhead_Triceps_Extension,10005,Overhead Triceps Extension,15,12.774206161499023,13
+RecoFit,43,event_gated_SNN,rf00064_s10005_Pushup_knee_or_foot_variation_,10005,Pushup (knee or foot variation),20,18.21547508239746,18
+RecoFit,43,event_gated_SNN,rf00065_s10005_Shoulder_Press_dumbbell_,10005,Shoulder Press (dumbbell),15,16.854637145996094,17
+RecoFit,43,event_gated_SNN,rf00066_s10005_Sit_up_hands_positioned_behind_head_,10005,Sit-up (hands positioned behind head),20,21.674205780029297,22
+RecoFit,43,event_gated_SNN,rf00067_s10005_Squat_arms_in_front_of_body_parallel_to_ground_,10005,"Squat (arms in front of body, parallel to ground)",30,30.120283126831055,30
+RecoFit,43,event_gated_SNN,rf00068_s10005_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10005,"Two-arm Dumbbell Curl (both arms, not alternating)",20,22.01023292541504,22
+RecoFit,43,event_gated_SNN,rf00069_s10005_V_up,10005,V-up,15,13.735188484191895,14
+RecoFit,44,ridge_detector_counts,rf00120_s10006_Burpee,10006,Burpee,15,21.717378616333008,22
+RecoFit,44,ridge_detector_counts,rf00121_s10006_Dip,10006,Dip,20,16.870342254638672,17
+RecoFit,44,ridge_detector_counts,rf00122_s10006_Lunge_alternating_both_legs_weight_optional_,10006,"Lunge (alternating both legs, weight optional)",20,22.82825469970703,23
+RecoFit,44,ridge_detector_counts,rf00123_s10006_Overhead_Triceps_Extension,10006,Overhead Triceps Extension,20,18.28681755065918,18
+RecoFit,44,ridge_detector_counts,rf00124_s10006_Pushup_knee_or_foot_variation_,10006,Pushup (knee or foot variation),20,18.674043655395508,19
+RecoFit,44,ridge_detector_counts,rf00125_s10006_Shoulder_Press_dumbbell_,10006,Shoulder Press (dumbbell),15,18.231752395629883,18
+RecoFit,44,ridge_detector_counts,rf00126_s10006_Sit_up_hands_positioned_behind_head_,10006,Sit-up (hands positioned behind head),20,22.669147491455078,23
+RecoFit,44,ridge_detector_counts,rf00127_s10006_Squat_arms_in_front_of_body_parallel_to_ground_,10006,"Squat (arms in front of body, parallel to ground)",30,29.481647491455078,29
+RecoFit,44,ridge_detector_counts,rf00128_s10006_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10006,"Two-arm Dumbbell Curl (both arms, not alternating)",20,20.04233169555664,20
+RecoFit,44,ridge_detector_counts,rf00129_s10006_V_up,10006,V-up,20,20.405963897705078,20
+RecoFit,44,event_gated_SNN,rf00120_s10006_Burpee,10006,Burpee,15,16.673580169677734,17
+RecoFit,44,event_gated_SNN,rf00121_s10006_Dip,10006,Dip,20,14.819463729858398,15
+RecoFit,44,event_gated_SNN,rf00122_s10006_Lunge_alternating_both_legs_weight_optional_,10006,"Lunge (alternating both legs, weight optional)",20,20.506622314453125,21
+RecoFit,44,event_gated_SNN,rf00123_s10006_Overhead_Triceps_Extension,10006,Overhead Triceps Extension,20,20.840837478637695,21
+RecoFit,44,event_gated_SNN,rf00124_s10006_Pushup_knee_or_foot_variation_,10006,Pushup (knee or foot variation),20,19.00359344482422,19
+RecoFit,44,event_gated_SNN,rf00125_s10006_Shoulder_Press_dumbbell_,10006,Shoulder Press (dumbbell),15,14.605923652648926,15
+RecoFit,44,event_gated_SNN,rf00126_s10006_Sit_up_hands_positioned_behind_head_,10006,Sit-up (hands positioned behind head),20,21.48847007751465,21
+RecoFit,44,event_gated_SNN,rf00127_s10006_Squat_arms_in_front_of_body_parallel_to_ground_,10006,"Squat (arms in front of body, parallel to ground)",30,27.920778274536133,28
+RecoFit,44,event_gated_SNN,rf00128_s10006_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10006,"Two-arm Dumbbell Curl (both arms, not alternating)",20,16.90677833557129,17
+RecoFit,44,event_gated_SNN,rf00129_s10006_V_up,10006,V-up,20,21.66602897644043,22

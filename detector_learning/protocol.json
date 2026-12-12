@@ -1,0 +1,20 @@
+{
+  "folds": "LOSOCV; held-out participant tested once",
+  "validation": "next participant cyclically",
+  "ridge_alphas": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "ridge_scaler": "training only",
+  "max_epochs": 40,
+  "patience": 4,
+  "selection": "best validation MAE",
+  "seed": 42,
+  "snn": "84 input events -> 24 LIF -> 84 sigmoid gates; softmax channel weights; event-weighted sum; no output bias",
+  "loss": "MSE",
+  "learning_rate": 0.003,
+  "test_reused": false,
+  "error_examples": "post-hoc descriptive only"
+}

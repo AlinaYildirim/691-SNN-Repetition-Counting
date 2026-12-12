@@ -1,0 +1,444 @@
+id,participant,exercise,count,split
+rf00000_s3_Burpee,3,Burpee,11,train
+rf00001_s3_Dip,3,Dip,15,train
+rf00002_s3_Lunge_alternating_both_legs_weight_optional_,3,"Lunge (alternating both legs, weight optional)",20,train
+rf00003_s3_Overhead_Triceps_Extension,3,Overhead Triceps Extension,15,train
+rf00004_s3_Pushup_knee_or_foot_variation_,3,Pushup (knee or foot variation),15,train
+rf00005_s3_Shoulder_Press_dumbbell_,3,Shoulder Press (dumbbell),15,train
+rf00006_s3_Sit_up_hands_positioned_behind_head_,3,Sit-up (hands positioned behind head),15,train
+rf00007_s3_Squat_arms_in_front_of_body_parallel_to_ground_,3,"Squat (arms in front of body, parallel to ground)",20,train
+rf00008_s3_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,3,"Two-arm Dumbbell Curl (both arms, not alternating)",15,train
+rf00009_s3_V_up,3,V-up,15,train
+rf00010_s81_Burpee,81,Burpee,10,test
+rf00011_s81_Dip,81,Dip,20,test
+rf00012_s81_Lunge_alternating_both_legs_weight_optional_,81,"Lunge (alternating both legs, weight optional)",18,test
+rf00013_s81_Overhead_Triceps_Extension,81,Overhead Triceps Extension,21,test
+rf00014_s81_Pushup_knee_or_foot_variation_,81,Pushup (knee or foot variation),15,test
+rf00015_s81_Shoulder_Press_dumbbell_,81,Shoulder Press (dumbbell),15,test
+rf00016_s81_Sit_up_hands_positioned_behind_head_,81,Sit-up (hands positioned behind head),15,test
+rf00017_s81_Squat_arms_in_front_of_body_parallel_to_ground_,81,"Squat (arms in front of body, parallel to ground)",30,test
+rf00018_s81_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,81,"Two-arm Dumbbell Curl (both arms, not alternating)",10,test
+rf00019_s81_V_up,81,V-up,15,test
+rf00020_s10002_Burpee,10002,Burpee,15,test
+rf00021_s10002_Dip,10002,Dip,20,test
+rf00022_s10002_Lunge_alternating_both_legs_weight_optional_,10002,"Lunge (alternating both legs, weight optional)",30,test
+rf00023_s10002_Overhead_Triceps_Extension,10002,Overhead Triceps Extension,20,test
+rf00024_s10002_Pushup_knee_or_foot_variation_,10002,Pushup (knee or foot variation),20,test
+rf00025_s10002_Shoulder_Press_dumbbell_,10002,Shoulder Press (dumbbell),20,test
+rf00026_s10002_Sit_up_hands_positioned_behind_head_,10002,Sit-up (hands positioned behind head),20,test
+rf00027_s10002_Squat_arms_in_front_of_body_parallel_to_ground_,10002,"Squat (arms in front of body, parallel to ground)",31,test
+rf00028_s10002_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10002,"Two-arm Dumbbell Curl (both arms, not alternating)",20,test
+rf00029_s10002_V_up,10002,V-up,20,test
+rf00030_s23_Burpee,23,Burpee,11,train
+rf00031_s23_Dip,23,Dip,20,train
+rf00032_s23_Lunge_alternating_both_legs_weight_optional_,23,"Lunge (alternating both legs, weight optional)",20,train
+rf00033_s23_Overhead_Triceps_Extension,23,Overhead Triceps Extension,25,train
+rf00034_s23_Pushup_knee_or_foot_variation_,23,Pushup (knee or foot variation),20,train
+rf00035_s23_Shoulder_Press_dumbbell_,23,Shoulder Press (dumbbell),25,train
+rf00036_s23_Sit_up_hands_positioned_behind_head_,23,Sit-up (hands positioned behind head),15,train
+rf00037_s23_Squat_arms_in_front_of_body_parallel_to_ground_,23,"Squat (arms in front of body, parallel to ground)",30,train
+rf00038_s23_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,23,"Two-arm Dumbbell Curl (both arms, not alternating)",25,train
+rf00039_s23_V_up,23,V-up,20,train
+rf00040_s76_Burpee,76,Burpee,12,train
+rf00041_s76_Dip,76,Dip,8,train
+rf00042_s76_Lunge_alternating_both_legs_weight_optional_,76,"Lunge (alternating both legs, weight optional)",20,train
+rf00043_s76_Overhead_Triceps_Extension,76,Overhead Triceps Extension,15,train
+rf00044_s76_Pushup_knee_or_foot_variation_,76,Pushup (knee or foot variation),9,train
+rf00045_s76_Shoulder_Press_dumbbell_,76,Shoulder Press (dumbbell),14,train
+rf00046_s76_Sit_up_hands_positioned_behind_head_,76,Sit-up (hands positioned behind head),15,train
+rf00047_s76_Squat_arms_in_front_of_body_parallel_to_ground_,76,"Squat (arms in front of body, parallel to ground)",19,train
+rf00048_s76_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,76,"Two-arm Dumbbell Curl (both arms, not alternating)",15,train
+rf00049_s76_V_up,76,V-up,15,train
+rf00050_s10004_Burpee,10004,Burpee,10,train
+rf00051_s10004_Dip,10004,Dip,15,train
+rf00052_s10004_Lunge_alternating_both_legs_weight_optional_,10004,"Lunge (alternating both legs, weight optional)",20,train
+rf00053_s10004_Overhead_Triceps_Extension,10004,Overhead Triceps Extension,14,train
+rf00054_s10004_Pushup_knee_or_foot_variation_,10004,Pushup (knee or foot variation),15,train
+rf00055_s10004_Shoulder_Press_dumbbell_,10004,Shoulder Press (dumbbell),20,train
+rf00056_s10004_Sit_up_hands_positioned_behind_head_,10004,Sit-up (hands positioned behind head),15,train
+rf00057_s10004_Squat_arms_in_front_of_body_parallel_to_ground_,10004,"Squat (arms in front of body, parallel to ground)",20,train
+rf00058_s10004_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10004,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00059_s10004_V_up,10004,V-up,16,train
+rf00060_s10005_Burpee,10005,Burpee,12,train
+rf00061_s10005_Dip,10005,Dip,15,train
+rf00062_s10005_Lunge_alternating_both_legs_weight_optional_,10005,"Lunge (alternating both legs, weight optional)",20,train
+rf00063_s10005_Overhead_Triceps_Extension,10005,Overhead Triceps Extension,15,train
+rf00064_s10005_Pushup_knee_or_foot_variation_,10005,Pushup (knee or foot variation),20,train
+rf00065_s10005_Shoulder_Press_dumbbell_,10005,Shoulder Press (dumbbell),15,train
+rf00066_s10005_Sit_up_hands_positioned_behind_head_,10005,Sit-up (hands positioned behind head),20,train
+rf00067_s10005_Squat_arms_in_front_of_body_parallel_to_ground_,10005,"Squat (arms in front of body, parallel to ground)",30,train
+rf00068_s10005_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10005,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00069_s10005_V_up,10005,V-up,15,train
+rf00070_s28_Burpee,28,Burpee,9,test
+rf00071_s28_Dip,28,Dip,21,test
+rf00072_s28_Lunge_alternating_both_legs_weight_optional_,28,"Lunge (alternating both legs, weight optional)",20,test
+rf00073_s28_Overhead_Triceps_Extension,28,Overhead Triceps Extension,20,test
+rf00074_s28_Pushup_knee_or_foot_variation_,28,Pushup (knee or foot variation),20,test
+rf00075_s28_Shoulder_Press_dumbbell_,28,Shoulder Press (dumbbell),20,test
+rf00076_s28_Sit_up_hands_positioned_behind_head_,28,Sit-up (hands positioned behind head),21,test
+rf00077_s28_Squat_arms_in_front_of_body_parallel_to_ground_,28,"Squat (arms in front of body, parallel to ground)",20,test
+rf00078_s28_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,28,"Two-arm Dumbbell Curl (both arms, not alternating)",21,test
+rf00079_s28_V_up,28,V-up,15,test
+rf00080_s216_Burpee,216,Burpee,15,train
+rf00081_s216_Dip,216,Dip,20,train
+rf00082_s216_Lunge_alternating_both_legs_weight_optional_,216,"Lunge (alternating both legs, weight optional)",30,train
+rf00083_s216_Overhead_Triceps_Extension,216,Overhead Triceps Extension,20,train
+rf00084_s216_Pushup_knee_or_foot_variation_,216,Pushup (knee or foot variation),15,train
+rf00085_s216_Shoulder_Press_dumbbell_,216,Shoulder Press (dumbbell),15,train
+rf00086_s216_Sit_up_hands_positioned_behind_head_,216,Sit-up (hands positioned behind head),17,train
+rf00087_s216_Squat_arms_in_front_of_body_parallel_to_ground_,216,"Squat (arms in front of body, parallel to ground)",30,train
+rf00088_s216_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,216,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00089_s216_V_up,216,V-up,20,train
+rf00090_s218_Burpee,218,Burpee,9,train
+rf00091_s218_Dip,218,Dip,15,train
+rf00092_s218_Lunge_alternating_both_legs_weight_optional_,218,"Lunge (alternating both legs, weight optional)",22,train
+rf00093_s218_Overhead_Triceps_Extension,218,Overhead Triceps Extension,20,train
+rf00094_s218_Pushup_knee_or_foot_variation_,218,Pushup (knee or foot variation),21,train
+rf00095_s218_Shoulder_Press_dumbbell_,218,Shoulder Press (dumbbell),15,train
+rf00096_s218_Sit_up_hands_positioned_behind_head_,218,Sit-up (hands positioned behind head),15,train
+rf00097_s218_Squat_arms_in_front_of_body_parallel_to_ground_,218,"Squat (arms in front of body, parallel to ground)",30,train
+rf00098_s218_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,218,"Two-arm Dumbbell Curl (both arms, not alternating)",19,train
+rf00099_s218_V_up,218,V-up,16,train
+rf00100_s223_Burpee,223,Burpee,9,train
+rf00101_s223_Dip,223,Dip,20,train
+rf00102_s223_Lunge_alternating_both_legs_weight_optional_,223,"Lunge (alternating both legs, weight optional)",20,train
+rf00103_s223_Overhead_Triceps_Extension,223,Overhead Triceps Extension,19,train
+rf00104_s223_Pushup_knee_or_foot_variation_,223,Pushup (knee or foot variation),18,train
+rf00105_s223_Shoulder_Press_dumbbell_,223,Shoulder Press (dumbbell),16,train
+rf00106_s223_Sit_up_hands_positioned_behind_head_,223,Sit-up (hands positioned behind head),21,train
+rf00107_s223_Squat_arms_in_front_of_body_parallel_to_ground_,223,"Squat (arms in front of body, parallel to ground)",27,train
+rf00108_s223_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,223,"Two-arm Dumbbell Curl (both arms, not alternating)",18,train
+rf00109_s223_V_up,223,V-up,17,train
+rf00110_s31_Burpee,31,Burpee,9,train
+rf00111_s31_Dip,31,Dip,19,train
+rf00112_s31_Lunge_alternating_both_legs_weight_optional_,31,"Lunge (alternating both legs, weight optional)",24,train
+rf00113_s31_Overhead_Triceps_Extension,31,Overhead Triceps Extension,14,train
+rf00114_s31_Pushup_knee_or_foot_variation_,31,Pushup (knee or foot variation),14,train
+rf00115_s31_Shoulder_Press_dumbbell_,31,Shoulder Press (dumbbell),17,train
+rf00116_s31_Sit_up_hands_positioned_behind_head_,31,Sit-up (hands positioned behind head),19,train
+rf00117_s31_Squat_arms_in_front_of_body_parallel_to_ground_,31,"Squat (arms in front of body, parallel to ground)",15,train
+rf00118_s31_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,31,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00119_s31_V_up,31,V-up,17,train
+rf00120_s10006_Burpee,10006,Burpee,15,train
+rf00121_s10006_Dip,10006,Dip,20,train
+rf00122_s10006_Lunge_alternating_both_legs_weight_optional_,10006,"Lunge (alternating both legs, weight optional)",20,train
+rf00123_s10006_Overhead_Triceps_Extension,10006,Overhead Triceps Extension,20,train
+rf00124_s10006_Pushup_knee_or_foot_variation_,10006,Pushup (knee or foot variation),20,train
+rf00125_s10006_Shoulder_Press_dumbbell_,10006,Shoulder Press (dumbbell),15,train
+rf00126_s10006_Sit_up_hands_positioned_behind_head_,10006,Sit-up (hands positioned behind head),20,train
+rf00127_s10006_Squat_arms_in_front_of_body_parallel_to_ground_,10006,"Squat (arms in front of body, parallel to ground)",30,train
+rf00128_s10006_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,10006,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00129_s10006_V_up,10006,V-up,20,train
+rf00130_s15_Burpee,15,Burpee,8,train
+rf00131_s15_Dip,15,Dip,14,train
+rf00132_s15_Lunge_alternating_both_legs_weight_optional_,15,"Lunge (alternating both legs, weight optional)",19,train
+rf00133_s15_Overhead_Triceps_Extension,15,Overhead Triceps Extension,17,train
+rf00134_s15_Pushup_knee_or_foot_variation_,15,Pushup (knee or foot variation),20,train
+rf00135_s15_Shoulder_Press_dumbbell_,15,Shoulder Press (dumbbell),15,train
+rf00136_s15_Sit_up_hands_positioned_behind_head_,15,Sit-up (hands positioned behind head),20,train
+rf00137_s15_Squat_arms_in_front_of_body_parallel_to_ground_,15,"Squat (arms in front of body, parallel to ground)",30,train
+rf00138_s15_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,15,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00139_s15_V_up,15,V-up,15,train
+rf00140_s502_Burpee,502,Burpee,15,val
+rf00141_s502_Dip,502,Dip,21,val
+rf00142_s502_Lunge_alternating_both_legs_weight_optional_,502,"Lunge (alternating both legs, weight optional)",21,val
+rf00143_s502_Overhead_Triceps_Extension,502,Overhead Triceps Extension,16,val
+rf00144_s502_Pushup_knee_or_foot_variation_,502,Pushup (knee or foot variation),19,val
+rf00145_s502_Shoulder_Press_dumbbell_,502,Shoulder Press (dumbbell),15,val
+rf00146_s502_Sit_up_hands_positioned_behind_head_,502,Sit-up (hands positioned behind head),20,val
+rf00147_s502_Squat_arms_in_front_of_body_parallel_to_ground_,502,"Squat (arms in front of body, parallel to ground)",20,val
+rf00148_s502_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,502,"Two-arm Dumbbell Curl (both arms, not alternating)",15,val
+rf00149_s502_V_up,502,V-up,15,val
+rf00150_s506_Burpee,506,Burpee,10,train
+rf00151_s506_Dip,506,Dip,15,train
+rf00152_s506_Lunge_alternating_both_legs_weight_optional_,506,"Lunge (alternating both legs, weight optional)",21,train
+rf00153_s506_Overhead_Triceps_Extension,506,Overhead Triceps Extension,14,train
+rf00154_s506_Pushup_knee_or_foot_variation_,506,Pushup (knee or foot variation),15,train
+rf00155_s506_Shoulder_Press_dumbbell_,506,Shoulder Press (dumbbell),15,train
+rf00156_s506_Sit_up_hands_positioned_behind_head_,506,Sit-up (hands positioned behind head),20,train
+rf00157_s506_Squat_arms_in_front_of_body_parallel_to_ground_,506,"Squat (arms in front of body, parallel to ground)",20,train
+rf00158_s506_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,506,"Two-arm Dumbbell Curl (both arms, not alternating)",15,train
+rf00159_s506_V_up,506,V-up,18,train
+rf00160_s512_Burpee,512,Burpee,9,train
+rf00161_s512_Dip,512,Dip,15,train
+rf00162_s512_Lunge_alternating_both_legs_weight_optional_,512,"Lunge (alternating both legs, weight optional)",20,train
+rf00163_s512_Overhead_Triceps_Extension,512,Overhead Triceps Extension,10,train
+rf00164_s512_Pushup_knee_or_foot_variation_,512,Pushup (knee or foot variation),20,train
+rf00165_s512_Shoulder_Press_dumbbell_,512,Shoulder Press (dumbbell),15,train
+rf00166_s512_Sit_up_hands_positioned_behind_head_,512,Sit-up (hands positioned behind head),20,train
+rf00167_s512_Squat_arms_in_front_of_body_parallel_to_ground_,512,"Squat (arms in front of body, parallel to ground)",10,train
+rf00168_s512_Squat_arms_in_front_of_body_parallel_to_ground_,512,"Squat (arms in front of body, parallel to ground)",10,train
+rf00169_s512_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,512,"Two-arm Dumbbell Curl (both arms, not alternating)",12,train
+rf00170_s512_V_up,512,V-up,15,train
+rf00171_s517_Burpee,517,Burpee,14,test
+rf00172_s517_Dip,517,Dip,20,test
+rf00173_s517_Lunge_alternating_both_legs_weight_optional_,517,"Lunge (alternating both legs, weight optional)",20,test
+rf00174_s517_Overhead_Triceps_Extension,517,Overhead Triceps Extension,20,test
+rf00175_s517_Pushup_knee_or_foot_variation_,517,Pushup (knee or foot variation),20,test
+rf00176_s517_Shoulder_Press_dumbbell_,517,Shoulder Press (dumbbell),15,test
+rf00177_s517_Sit_up_hands_positioned_behind_head_,517,Sit-up (hands positioned behind head),20,test
+rf00178_s517_Squat_arms_in_front_of_body_parallel_to_ground_,517,"Squat (arms in front of body, parallel to ground)",30,test
+rf00179_s517_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,517,"Two-arm Dumbbell Curl (both arms, not alternating)",20,test
+rf00180_s517_V_up,517,V-up,15,test
+rf00181_s224_Burpee,224,Burpee,7,test
+rf00182_s224_Dip,224,Dip,7,test
+rf00183_s224_Lunge_alternating_both_legs_weight_optional_,224,"Lunge (alternating both legs, weight optional)",19,test
+rf00184_s224_Pushup_knee_or_foot_variation_,224,Pushup (knee or foot variation),18,test
+rf00185_s224_Shoulder_Press_dumbbell_,224,Shoulder Press (dumbbell),14,test
+rf00186_s224_Sit_up_hands_positioned_behind_head_,224,Sit-up (hands positioned behind head),15,test
+rf00187_s224_Squat_arms_in_front_of_body_parallel_to_ground_,224,"Squat (arms in front of body, parallel to ground)",13,test
+rf00188_s224_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,224,"Two-arm Dumbbell Curl (both arms, not alternating)",18,test
+rf00189_s224_V_up,224,V-up,15,test
+rf00190_s229_Burpee,229,Burpee,10,train
+rf00191_s229_Dip,229,Dip,19,train
+rf00192_s229_Lunge_alternating_both_legs_weight_optional_,229,"Lunge (alternating both legs, weight optional)",20,train
+rf00193_s229_Overhead_Triceps_Extension,229,Overhead Triceps Extension,15,train
+rf00194_s229_Pushup_knee_or_foot_variation_,229,Pushup (knee or foot variation),15,train
+rf00195_s229_Shoulder_Press_dumbbell_,229,Shoulder Press (dumbbell),15,train
+rf00196_s229_Sit_up_hands_positioned_behind_head_,229,Sit-up (hands positioned behind head),15,train
+rf00197_s229_Squat_arms_in_front_of_body_parallel_to_ground_,229,"Squat (arms in front of body, parallel to ground)",20,train
+rf00198_s229_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,229,"Two-arm Dumbbell Curl (both arms, not alternating)",15,train
+rf00199_s229_V_up,229,V-up,15,train
+rf00200_s69_Burpee,69,Burpee,10,train
+rf00201_s69_Dip,69,Dip,15,train
+rf00202_s69_Lunge_alternating_both_legs_weight_optional_,69,"Lunge (alternating both legs, weight optional)",20,train
+rf00203_s69_Overhead_Triceps_Extension,69,Overhead Triceps Extension,20,train
+rf00204_s69_Pushup_knee_or_foot_variation_,69,Pushup (knee or foot variation),15,train
+rf00205_s69_Shoulder_Press_dumbbell_,69,Shoulder Press (dumbbell),21,train
+rf00206_s69_Sit_up_hands_positioned_behind_head_,69,Sit-up (hands positioned behind head),20,train
+rf00207_s69_Squat_arms_in_front_of_body_parallel_to_ground_,69,"Squat (arms in front of body, parallel to ground)",30,train
+rf00208_s69_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,69,"Two-arm Dumbbell Curl (both arms, not alternating)",35,train
+rf00209_s69_V_up,69,V-up,15,train
+rf00210_s228_Burpee,228,Burpee,13,train
+rf00211_s228_Dip,228,Dip,21,train
+rf00212_s228_Lunge_alternating_both_legs_weight_optional_,228,"Lunge (alternating both legs, weight optional)",22,train
+rf00213_s228_Overhead_Triceps_Extension,228,Overhead Triceps Extension,15,train
+rf00214_s228_Pushup_knee_or_foot_variation_,228,Pushup (knee or foot variation),17,train
+rf00215_s228_Shoulder_Press_dumbbell_,228,Shoulder Press (dumbbell),20,train
+rf00216_s228_Sit_up_hands_positioned_behind_head_,228,Sit-up (hands positioned behind head),20,train
+rf00217_s228_Squat_arms_in_front_of_body_parallel_to_ground_,228,"Squat (arms in front of body, parallel to ground)",20,train
+rf00218_s228_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,228,"Two-arm Dumbbell Curl (both arms, not alternating)",19,train
+rf00219_s228_V_up,228,V-up,17,train
+rf00220_s230_Burpee,230,Burpee,10,train
+rf00221_s230_Dip,230,Dip,15,train
+rf00222_s230_Lunge_alternating_both_legs_weight_optional_,230,"Lunge (alternating both legs, weight optional)",20,train
+rf00223_s230_Overhead_Triceps_Extension,230,Overhead Triceps Extension,18,train
+rf00224_s230_Pushup_knee_or_foot_variation_,230,Pushup (knee or foot variation),20,train
+rf00225_s230_Shoulder_Press_dumbbell_,230,Shoulder Press (dumbbell),20,train
+rf00226_s230_Sit_up_hands_positioned_behind_head_,230,Sit-up (hands positioned behind head),14,train
+rf00227_s230_Squat_arms_in_front_of_body_parallel_to_ground_,230,"Squat (arms in front of body, parallel to ground)",30,train
+rf00228_s230_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,230,"Two-arm Dumbbell Curl (both arms, not alternating)",21,train
+rf00229_s230_V_up,230,V-up,15,train
+rf00230_s236_Burpee,236,Burpee,15,train
+rf00231_s236_Dip,236,Dip,20,train
+rf00232_s236_Lunge_alternating_both_legs_weight_optional_,236,"Lunge (alternating both legs, weight optional)",15,train
+rf00233_s236_Overhead_Triceps_Extension,236,Overhead Triceps Extension,15,train
+rf00234_s236_Pushup_knee_or_foot_variation_,236,Pushup (knee or foot variation),20,train
+rf00235_s236_Shoulder_Press_dumbbell_,236,Shoulder Press (dumbbell),20,train
+rf00236_s236_Sit_up_hands_positioned_behind_head_,236,Sit-up (hands positioned behind head),20,train
+rf00237_s236_Squat_arms_in_front_of_body_parallel_to_ground_,236,"Squat (arms in front of body, parallel to ground)",30,train
+rf00238_s236_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,236,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00239_s236_V_up,236,V-up,20,train
+rf00240_s238_Burpee,238,Burpee,11,train
+rf00241_s238_Dip,238,Dip,15,train
+rf00242_s238_Lunge_alternating_both_legs_weight_optional_,238,"Lunge (alternating both legs, weight optional)",16,train
+rf00243_s238_Overhead_Triceps_Extension,238,Overhead Triceps Extension,17,train
+rf00244_s238_Pushup_knee_or_foot_variation_,238,Pushup (knee or foot variation),18,train
+rf00245_s238_Shoulder_Press_dumbbell_,238,Shoulder Press (dumbbell),18,train
+rf00246_s238_Sit_up_hands_positioned_behind_head_,238,Sit-up (hands positioned behind head),20,train
+rf00247_s238_Squat_arms_in_front_of_body_parallel_to_ground_,238,"Squat (arms in front of body, parallel to ground)",22,train
+rf00248_s238_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,238,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00249_s238_V_up,238,V-up,15,train
+rf00250_s239_Burpee,239,Burpee,10,train
+rf00251_s239_Dip,239,Dip,10,train
+rf00252_s239_Lunge_alternating_both_legs_weight_optional_,239,"Lunge (alternating both legs, weight optional)",20,train
+rf00253_s239_Overhead_Triceps_Extension,239,Overhead Triceps Extension,20,train
+rf00254_s239_Pushup_knee_or_foot_variation_,239,Pushup (knee or foot variation),15,train
+rf00255_s239_Shoulder_Press_dumbbell_,239,Shoulder Press (dumbbell),20,train
+rf00256_s239_Sit_up_hands_positioned_behind_head_,239,Sit-up (hands positioned behind head),15,train
+rf00257_s239_Squat_arms_in_front_of_body_parallel_to_ground_,239,"Squat (arms in front of body, parallel to ground)",20,train
+rf00258_s239_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,239,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00259_s239_V_up,239,V-up,9,train
+rf00260_s232_Burpee,232,Burpee,15,val
+rf00261_s232_Dip,232,Dip,17,val
+rf00262_s232_Lunge_alternating_both_legs_weight_optional_,232,"Lunge (alternating both legs, weight optional)",20,val
+rf00263_s232_Overhead_Triceps_Extension,232,Overhead Triceps Extension,21,val
+rf00264_s232_Pushup_knee_or_foot_variation_,232,Pushup (knee or foot variation),15,val
+rf00265_s232_Shoulder_Press_dumbbell_,232,Shoulder Press (dumbbell),17,val
+rf00266_s232_Sit_up_hands_positioned_behind_head_,232,Sit-up (hands positioned behind head),16,val
+rf00267_s232_Squat_arms_in_front_of_body_parallel_to_ground_,232,"Squat (arms in front of body, parallel to ground)",25,val
+rf00268_s232_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,232,"Two-arm Dumbbell Curl (both arms, not alternating)",21,val
+rf00269_s232_V_up,232,V-up,15,val
+rf00270_s233_Burpee,233,Burpee,15,train
+rf00271_s233_Dip,233,Dip,19,train
+rf00272_s233_Lunge_alternating_both_legs_weight_optional_,233,"Lunge (alternating both legs, weight optional)",30,train
+rf00273_s233_Overhead_Triceps_Extension,233,Overhead Triceps Extension,20,train
+rf00274_s233_Pushup_knee_or_foot_variation_,233,Pushup (knee or foot variation),20,train
+rf00275_s233_Shoulder_Press_dumbbell_,233,Shoulder Press (dumbbell),20,train
+rf00276_s233_Sit_up_hands_positioned_behind_head_,233,Sit-up (hands positioned behind head),15,train
+rf00277_s233_Squat_arms_in_front_of_body_parallel_to_ground_,233,"Squat (arms in front of body, parallel to ground)",30,train
+rf00278_s233_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,233,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00279_s233_V_up,233,V-up,15,train
+rf00280_s235_Burpee,235,Burpee,14,val
+rf00281_s235_Dip,235,Dip,21,val
+rf00282_s235_Lunge_alternating_both_legs_weight_optional_,235,"Lunge (alternating both legs, weight optional)",16,val
+rf00283_s235_Overhead_Triceps_Extension,235,Overhead Triceps Extension,15,val
+rf00284_s235_Pushup_knee_or_foot_variation_,235,Pushup (knee or foot variation),15,val
+rf00285_s235_Shoulder_Press_dumbbell_,235,Shoulder Press (dumbbell),20,val
+rf00286_s235_Sit_up_hands_positioned_behind_head_,235,Sit-up (hands positioned behind head),20,val
+rf00287_s235_Squat_arms_in_front_of_body_parallel_to_ground_,235,"Squat (arms in front of body, parallel to ground)",20,val
+rf00288_s235_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,235,"Two-arm Dumbbell Curl (both arms, not alternating)",26,val
+rf00289_s235_V_up,235,V-up,16,val
+rf00290_s242_Burpee,242,Burpee,14,test
+rf00291_s242_Dip,242,Dip,20,test
+rf00292_s242_Lunge_alternating_both_legs_weight_optional_,242,"Lunge (alternating both legs, weight optional)",20,test
+rf00293_s242_Overhead_Triceps_Extension,242,Overhead Triceps Extension,20,test
+rf00294_s242_Pushup_knee_or_foot_variation_,242,Pushup (knee or foot variation),20,test
+rf00295_s242_Shoulder_Press_dumbbell_,242,Shoulder Press (dumbbell),20,test
+rf00296_s242_Sit_up_hands_positioned_behind_head_,242,Sit-up (hands positioned behind head),20,test
+rf00297_s242_Squat_arms_in_front_of_body_parallel_to_ground_,242,"Squat (arms in front of body, parallel to ground)",30,test
+rf00298_s242_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,242,"Two-arm Dumbbell Curl (both arms, not alternating)",20,test
+rf00299_s242_V_up,242,V-up,20,test
+rf00300_s244_Burpee,244,Burpee,11,test
+rf00301_s244_Dip,244,Dip,15,test
+rf00302_s244_Lunge_alternating_both_legs_weight_optional_,244,"Lunge (alternating both legs, weight optional)",10,test
+rf00303_s244_Overhead_Triceps_Extension,244,Overhead Triceps Extension,15,test
+rf00304_s244_Pushup_knee_or_foot_variation_,244,Pushup (knee or foot variation),15,test
+rf00305_s244_Shoulder_Press_dumbbell_,244,Shoulder Press (dumbbell),15,test
+rf00306_s244_Sit_up_hands_positioned_behind_head_,244,Sit-up (hands positioned behind head),20,test
+rf00307_s244_Squat_arms_in_front_of_body_parallel_to_ground_,244,"Squat (arms in front of body, parallel to ground)",20,test
+rf00308_s244_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,244,"Two-arm Dumbbell Curl (both arms, not alternating)",15,test
+rf00309_s244_V_up,244,V-up,15,test
+rf00310_s240_Burpee,240,Burpee,10,val
+rf00311_s240_Dip,240,Dip,20,val
+rf00312_s240_Lunge_alternating_both_legs_weight_optional_,240,"Lunge (alternating both legs, weight optional)",20,val
+rf00313_s240_Pushup_knee_or_foot_variation_,240,Pushup (knee or foot variation),30,val
+rf00314_s240_Shoulder_Press_dumbbell_,240,Shoulder Press (dumbbell),15,val
+rf00315_s240_Sit_up_hands_positioned_behind_head_,240,Sit-up (hands positioned behind head),20,val
+rf00316_s240_Squat_arms_in_front_of_body_parallel_to_ground_,240,"Squat (arms in front of body, parallel to ground)",25,val
+rf00317_s240_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,240,"Two-arm Dumbbell Curl (both arms, not alternating)",20,val
+rf00318_s240_V_up,240,V-up,15,val
+rf00319_s241_Burpee,241,Burpee,10,train
+rf00320_s241_Dip,241,Dip,15,train
+rf00321_s241_Lunge_alternating_both_legs_weight_optional_,241,"Lunge (alternating both legs, weight optional)",20,train
+rf00322_s241_Overhead_Triceps_Extension,241,Overhead Triceps Extension,20,train
+rf00323_s241_Pushup_knee_or_foot_variation_,241,Pushup (knee or foot variation),15,train
+rf00324_s241_Shoulder_Press_dumbbell_,241,Shoulder Press (dumbbell),16,train
+rf00325_s241_Sit_up_hands_positioned_behind_head_,241,Sit-up (hands positioned behind head),15,train
+rf00326_s241_Squat_arms_in_front_of_body_parallel_to_ground_,241,"Squat (arms in front of body, parallel to ground)",15,train
+rf00327_s241_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,241,"Two-arm Dumbbell Curl (both arms, not alternating)",17,train
+rf00328_s241_V_up,241,V-up,13,train
+rf00329_s526_Burpee,526,Burpee,10,test
+rf00330_s526_Burpee,526,Burpee,10,test
+rf00331_s526_Dip,526,Dip,10,test
+rf00332_s526_Dip,526,Dip,10,test
+rf00333_s526_Dip,526,Dip,10,test
+rf00334_s526_Lunge_alternating_both_legs_weight_optional_,526,"Lunge (alternating both legs, weight optional)",20,test
+rf00335_s526_Overhead_Triceps_Extension,526,Overhead Triceps Extension,10,test
+rf00336_s526_Overhead_Triceps_Extension,526,Overhead Triceps Extension,10,test
+rf00337_s526_Pushup_knee_or_foot_variation_,526,Pushup (knee or foot variation),25,test
+rf00338_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,test
+rf00339_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,test
+rf00340_s526_Shoulder_Press_dumbbell_,526,Shoulder Press (dumbbell),10,test
+rf00341_s526_Sit_up_hands_positioned_behind_head_,526,Sit-up (hands positioned behind head),30,test
+rf00342_s526_Squat_arms_in_front_of_body_parallel_to_ground_,526,"Squat (arms in front of body, parallel to ground)",10,test
+rf00343_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,test
+rf00344_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,test
+rf00345_s526_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,526,"Two-arm Dumbbell Curl (both arms, not alternating)",10,test
+rf00346_s526_V_up,526,V-up,10,test
+rf00347_s526_V_up,526,V-up,10,test
+rf00348_s526_V_up,526,V-up,10,test
+rf00349_s246_Burpee,246,Burpee,12,val
+rf00350_s246_Dip,246,Dip,20,val
+rf00351_s246_Lunge_alternating_both_legs_weight_optional_,246,"Lunge (alternating both legs, weight optional)",21,val
+rf00352_s246_Overhead_Triceps_Extension,246,Overhead Triceps Extension,20,val
+rf00353_s246_Pushup_knee_or_foot_variation_,246,Pushup (knee or foot variation),20,val
+rf00354_s246_Shoulder_Press_dumbbell_,246,Shoulder Press (dumbbell),15,val
+rf00355_s246_Sit_up_hands_positioned_behind_head_,246,Sit-up (hands positioned behind head),20,val
+rf00356_s246_Squat_arms_in_front_of_body_parallel_to_ground_,246,"Squat (arms in front of body, parallel to ground)",20,val
+rf00357_s246_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,246,"Two-arm Dumbbell Curl (both arms, not alternating)",15,val
+rf00358_s246_V_up,246,V-up,15,val
+rf00359_s525_Burpee,525,Burpee,10,val
+rf00360_s525_Dip,525,Dip,20,val
+rf00361_s525_Lunge_alternating_both_legs_weight_optional_,525,"Lunge (alternating both legs, weight optional)",24,val
+rf00362_s525_Overhead_Triceps_Extension,525,Overhead Triceps Extension,20,val
+rf00363_s525_Pushup_knee_or_foot_variation_,525,Pushup (knee or foot variation),20,val
+rf00364_s525_Shoulder_Press_dumbbell_,525,Shoulder Press (dumbbell),20,val
+rf00365_s525_Sit_up_hands_positioned_behind_head_,525,Sit-up (hands positioned behind head),20,val
+rf00366_s525_Squat_arms_in_front_of_body_parallel_to_ground_,525,"Squat (arms in front of body, parallel to ground)",30,val
+rf00367_s525_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,525,"Two-arm Dumbbell Curl (both arms, not alternating)",20,val
+rf00368_s525_V_up,525,V-up,20,val
+rf00369_s247_Burpee,247,Burpee,10,train
+rf00370_s247_Dip,247,Dip,15,train
+rf00371_s247_Lunge_alternating_both_legs_weight_optional_,247,"Lunge (alternating both legs, weight optional)",21,train
+rf00372_s247_Overhead_Triceps_Extension,247,Overhead Triceps Extension,16,train
+rf00373_s247_Pushup_knee_or_foot_variation_,247,Pushup (knee or foot variation),15,train
+rf00374_s247_Shoulder_Press_dumbbell_,247,Shoulder Press (dumbbell),15,train
+rf00375_s247_Sit_up_hands_positioned_behind_head_,247,Sit-up (hands positioned behind head),15,train
+rf00376_s247_Squat_arms_in_front_of_body_parallel_to_ground_,247,"Squat (arms in front of body, parallel to ground)",20,train
+rf00377_s247_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,247,"Two-arm Dumbbell Curl (both arms, not alternating)",15,train
+rf00378_s247_V_up,247,V-up,15,train
+rf00379_s248_Burpee,248,Burpee,12,train
+rf00380_s248_Dip,248,Dip,16,train
+rf00381_s248_Lunge_alternating_both_legs_weight_optional_,248,"Lunge (alternating both legs, weight optional)",20,train
+rf00382_s248_Overhead_Triceps_Extension,248,Overhead Triceps Extension,21,train
+rf00383_s248_Pushup_knee_or_foot_variation_,248,Pushup (knee or foot variation),15,train
+rf00384_s248_Shoulder_Press_dumbbell_,248,Shoulder Press (dumbbell),20,train
+rf00385_s248_Sit_up_hands_positioned_behind_head_,248,Sit-up (hands positioned behind head),19,train
+rf00386_s248_Squat_arms_in_front_of_body_parallel_to_ground_,248,"Squat (arms in front of body, parallel to ground)",21,train
+rf00387_s248_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,248,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00388_s248_V_up,248,V-up,15,train
+rf00389_s13_Burpee,13,Burpee,15,train
+rf00390_s13_Dip,13,Dip,15,train
+rf00391_s13_Lunge_alternating_both_legs_weight_optional_,13,"Lunge (alternating both legs, weight optional)",20,train
+rf00392_s13_Overhead_Triceps_Extension,13,Overhead Triceps Extension,20,train
+rf00393_s13_Pushup_knee_or_foot_variation_,13,Pushup (knee or foot variation),15,train
+rf00394_s13_Shoulder_Press_dumbbell_,13,Shoulder Press (dumbbell),20,train
+rf00395_s13_Sit_up_hands_positioned_behind_head_,13,Sit-up (hands positioned behind head),10,train
+rf00396_s13_Squat_arms_in_front_of_body_parallel_to_ground_,13,"Squat (arms in front of body, parallel to ground)",30,train
+rf00397_s13_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,13,"Two-arm Dumbbell Curl (both arms, not alternating)",20,train
+rf00398_s13_V_up,13,V-up,10,train
+rf00399_s252_Burpee,252,Burpee,10,val
+rf00400_s252_Dip,252,Dip,14,val
+rf00401_s252_Lunge_alternating_both_legs_weight_optional_,252,"Lunge (alternating both legs, weight optional)",20,val
+rf00402_s252_Overhead_Triceps_Extension,252,Overhead Triceps Extension,15,val
+rf00403_s252_Pushup_knee_or_foot_variation_,252,Pushup (knee or foot variation),15,val
+rf00404_s252_Shoulder_Press_dumbbell_,252,Shoulder Press (dumbbell),15,val
+rf00405_s252_Sit_up_hands_positioned_behind_head_,252,Sit-up (hands positioned behind head),10,val
+rf00406_s252_Squat_arms_in_front_of_body_parallel_to_ground_,252,"Squat (arms in front of body, parallel to ground)",20,val
+rf00407_s252_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,252,"Two-arm Dumbbell Curl (both arms, not alternating)",20,val
+rf00408_s252_V_up,252,V-up,15,val
+rf00409_s253_Burpee,253,Burpee,21,train
+rf00410_s253_Dip,253,Dip,20,train
+rf00411_s253_Lunge_alternating_both_legs_weight_optional_,253,"Lunge (alternating both legs, weight optional)",16,train
+rf00412_s253_Overhead_Triceps_Extension,253,Overhead Triceps Extension,20,train
+rf00413_s253_Pushup_knee_or_foot_variation_,253,Pushup (knee or foot variation),20,train
+rf00414_s253_Shoulder_Press_dumbbell_,253,Shoulder Press (dumbbell),20,train
+rf00415_s253_Sit_up_hands_positioned_behind_head_,253,Sit-up (hands positioned behind head),20,train
+rf00416_s253_Squat_arms_in_front_of_body_parallel_to_ground_,253,"Squat (arms in front of body, parallel to ground)",30,train
+rf00417_s253_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,253,"Two-arm Dumbbell Curl (both arms, not alternating)",15,train
+rf00418_s253_V_up,253,V-up,20,train
+rf00419_s532_Burpee,532,Burpee,9,train
+rf00420_s532_Dip,532,Dip,15,train
+rf00421_s532_Lunge_alternating_both_legs_weight_optional_,532,"Lunge (alternating both legs, weight optional)",20,train
+rf00422_s532_Overhead_Triceps_Extension,532,Overhead Triceps Extension,13,train
+rf00423_s532_Pushup_knee_or_foot_variation_,532,Pushup (knee or foot variation),20,train
+rf00424_s532_Shoulder_Press_dumbbell_,532,Shoulder Press (dumbbell),20,train
+rf00425_s532_Sit_up_hands_positioned_behind_head_,532,Sit-up (hands positioned behind head),18,train
+rf00426_s532_Squat_arms_in_front_of_body_parallel_to_ground_,532,"Squat (arms in front of body, parallel to ground)",20,train
+rf00427_s532_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,532,"Two-arm Dumbbell Curl (both arms, not alternating)",15,train
+rf00428_s532_V_up,532,V-up,20,train
+rf00429_s531_Burpee,531,Burpee,10,test
+rf00430_s531_Dip,531,Dip,18,test
+rf00431_s531_Lunge_alternating_both_legs_weight_optional_,531,"Lunge (alternating both legs, weight optional)",20,test
+rf00432_s531_Overhead_Triceps_Extension,531,Overhead Triceps Extension,20,test
+rf00433_s531_Pushup_knee_or_foot_variation_,531,Pushup (knee or foot variation),20,test
+rf00434_s531_Shoulder_Press_dumbbell_,531,Shoulder Press (dumbbell),15,test
+rf00435_s531_Sit_up_hands_positioned_behind_head_,531,Sit-up (hands positioned behind head),20,test
+rf00436_s531_Squat_arms_in_front_of_body_parallel_to_ground_,531,"Squat (arms in front of body, parallel to ground)",25,test
+rf00437_s531_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,531,"Two-arm Dumbbell Curl (both arms, not alternating)",10,test
+rf00438_s531_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,531,"Two-arm Dumbbell Curl (both arms, not alternating)",10,test
+rf00439_s531_V_up,531,V-up,15,test
+rf00440_s539_Dip,539,Dip,15,train
+rf00441_s539_Pushup_knee_or_foot_variation_,539,Pushup (knee or foot variation),11,train
+rf00442_s539_Two_arm_Dumbbell_Curl_both_arms_not_alternating_,539,"Two-arm Dumbbell Curl (both arms, not alternating)",17,train
